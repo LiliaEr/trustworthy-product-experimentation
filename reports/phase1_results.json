@@ -1,0 +1,25 @@
+{
+  "input_sha256": "9f53027065840672e77303281289988371d4a6b67c7dcd3bd4e6306a2a263dc8",
+  "n": 90189,
+  "srm_p": 0.008607987810836243,
+  "expected_treatment_share": 0.5,
+  "design": {
+    "baseline_d7": 0.2,
+    "absolute_mde": 0.01,
+    "alpha": 0.05,
+    "power": 0.8,
+    "per_arm_n": 25583
+  },
+  "bootstrap_resamples": 20000,
+  "permutation_resamples": 100000,
+  "pooled_p99_cap": 493.0,
+  "seed": 42,
+  "max_rounds": 49854,
+  "max_rounds_arm": "gate_30",
+  "rounds_bca_ci": [
+    -5.499528307252846,
+    0.5585528207455098
+  ],
+  "inference_status": "exploratory_conditional_on_valid_assignment",
+  "srm_gate_passed": false
+}

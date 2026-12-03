@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cookie-cats",
+    "title": "Cookie Cats",
+    "phase": "Фаза 1",
+    "status": "ready",
+    "topic": "Дизайн и аудит A/B-теста",
+    "question": "Стоит ли переносить барьер с уровня 30 на 40?",
+    "dataset": "90 189 игроков"
+  },
+  {
+    "id": "flood-it",
+    "title": "Flood-It",
+    "phase": "Фаза 2",
+    "status": "planned",
+    "topic": "Когортный анализ",
+    "question": "Как меняются удержание и прохождение уровней?",
+    "dataset": "BigQuery · события игры"
+  },
+  {
+    "id": "simulations",
+    "title": "Надёжность методов",
+    "phase": "Фаза 3",
+    "status": "planned",
+    "topic": "Симуляции",
+    "question": "Когда статистические методы дают ненадёжный результат?",
+    "dataset": "Монте-Карло · CUPED · дельта-метод"
+  },
+  {
+    "id": "hillstrom",
+    "title": "Hillstrom",
+    "phase": "Фаза 4",
+    "status": "planned",
+    "topic": "Причинный анализ",
+    "question": "Кому стоит отправлять коммуникацию?",
+    "dataset": "Причинные оценки · uplift"
+  }
+]

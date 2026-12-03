@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Собранная витрина (dashboard.html в корне оставляем для публикации)
+dashboards/dist/
+dashboards/.data-app-offline/
+dashboards/node_modules/
+
+# Локальные настройки и рабочая история
+.env
+.env.*
+!.env.example
+notes/reviews/

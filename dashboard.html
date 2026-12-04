@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff">
-<meta name="data-app-snapshot-sha256" content="d048f41d54b3358c72b99392822bb6ba1270defa8da9e844f1125523191cfeca">
+<meta name="data-app-snapshot-sha256" content="b276c0fe72e2dffa5a5792517e24756c7e4f8ea46e962f2d390d2e8906f365d8">
 <meta name="data-app-chart-delivery" content="bundled">
 <meta name="data-app-runtime-sha256" content="916b94ce943116be361cec379e4d341661a4f1f18fee2be142cab27bacd2fa02">
 <meta name="data-app-bootstrap" content="deferred-content-v1">
@@ -36,7 +36,7 @@
   "title": "Продуктовые эксперименты",
   "buildStatus": "complete",
   "status": "reviewed",
-  "generatedAt": "2026-12-03T17:20:23.860298+00:00",
+  "generatedAt": "2026-12-04T11:19:12.820452+00:00",
   "filters": [],
   "queries": {
     "cc_effects": {
@@ -87,12 +87,19 @@
           "Все игроки доступной выгрузки; даты наблюдения неизвестны."
         ],
         "caveats": [
-          "Готовые оценки относятся к полной выборке."
+          "Готовые оценки относятся к полной выборке.",
+          "Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено."
         ],
         "evidenceFlow": [
           {
             "title": "Воспроизведение",
             "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
+          }
+        ],
+        "links": [
+          {
+            "label": "Cookie Cats — Kaggle, arpitdw, version 1",
+            "url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats"
           }
         ]
       }
@@ -127,7 +134,8 @@
           "Все игроки доступной выгрузки; даты наблюдения неизвестны."
         ],
         "caveats": [
-          "Готовые оценки относятся к полной выборке."
+          "Готовые оценки относятся к полной выборке.",
+          "Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено."
         ],
         "evidenceFlow": [
           {
@@ -135,7 +143,13 @@
             "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
           }
         ],
-        "sql": "-- Выполнить для cookie_cats, зарегистрированной из исходного CSV без фильтрации.\nSELECT count(*) AS rows, count(DISTINCT userid) AS unique_users,\n count(*) - count(DISTINCT userid) AS duplicate_or_null_user_rows,\n count(*) FILTER (WHERE userid IS NULL OR version IS NULL OR sum_gamerounds IS NULL\n   OR retention_1 IS NULL OR retention_7 IS NULL) AS rows_with_nulls,\n count(*) FILTER (WHERE version NOT IN ('gate_30', 'gate_40')) AS invalid_versions,\n count(*) FILTER (WHERE sum_gamerounds \u003c 0 OR sum_gamerounds != floor(sum_gamerounds)) AS invalid_rounds\nFROM cookie_cats;\nSELECT version, count(*) AS players, avg(retention_1::INTEGER) AS retention_d1,\n avg(retention_7::INTEGER) AS retention_d7, avg(sum_gamerounds) AS mean_rounds,\n median(sum_gamerounds) AS median_rounds, max(sum_gamerounds) AS max_rounds\nFROM cookie_cats GROUP BY version ORDER BY version;\n"
+        "sql": "-- Выполнить для cookie_cats, зарегистрированной из исходного CSV без фильтрации.\nSELECT count(*) AS rows, count(DISTINCT userid) AS unique_users,\n count(*) - count(DISTINCT userid) AS duplicate_or_null_user_rows,\n count(*) FILTER (WHERE userid IS NULL OR version IS NULL OR sum_gamerounds IS NULL\n   OR retention_1 IS NULL OR retention_7 IS NULL) AS rows_with_nulls,\n count(*) FILTER (WHERE version NOT IN ('gate_30', 'gate_40')) AS invalid_versions,\n count(*) FILTER (WHERE sum_gamerounds \u003c 0 OR sum_gamerounds != floor(sum_gamerounds)) AS invalid_rounds\nFROM cookie_cats;\nSELECT version, count(*) AS players, avg(retention_1::INTEGER) AS retention_d1,\n avg(retention_7::INTEGER) AS retention_d7, avg(sum_gamerounds) AS mean_rounds,\n median(sum_gamerounds) AS median_rounds, max(sum_gamerounds) AS max_rounds\nFROM cookie_cats GROUP BY version ORDER BY version;\n",
+        "links": [
+          {
+            "label": "Cookie Cats — Kaggle, arpitdw, version 1",
+            "url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats"
+          }
+        ]
       }
     },
     "cc_sensitivity": {
@@ -177,12 +191,19 @@
           "Все игроки доступной выгрузки; даты наблюдения неизвестны."
         ],
         "caveats": [
-          "Готовые оценки относятся к полной выборке."
+          "Готовые оценки относятся к полной выборке.",
+          "Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено."
         ],
         "evidenceFlow": [
           {
             "title": "Воспроизведение",
             "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
+          }
+        ],
+        "links": [
+          {
+            "label": "Cookie Cats — Kaggle, arpitdw, version 1",
+            "url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats"
           }
         ]
       }
@@ -207,7 +228,8 @@
           "Все игроки доступной выгрузки; даты наблюдения неизвестны."
         ],
         "caveats": [
-          "Готовые оценки относятся к полной выборке."
+          "Готовые оценки относятся к полной выборке.",
+          "Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено."
         ],
         "evidenceFlow": [
           {
@@ -215,34 +237,52 @@
             "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
           }
         ],
-        "sql": "-- Выполнить для cookie_cats, зарегистрированной из исходного CSV без фильтрации.\nSELECT count(*) AS rows, count(DISTINCT userid) AS unique_users,\n count(*) - count(DISTINCT userid) AS duplicate_or_null_user_rows,\n count(*) FILTER (WHERE userid IS NULL OR version IS NULL OR sum_gamerounds IS NULL\n   OR retention_1 IS NULL OR retention_7 IS NULL) AS rows_with_nulls,\n count(*) FILTER (WHERE version NOT IN ('gate_30', 'gate_40')) AS invalid_versions,\n count(*) FILTER (WHERE sum_gamerounds \u003c 0 OR sum_gamerounds != floor(sum_gamerounds)) AS invalid_rounds\nFROM cookie_cats;\nSELECT version, count(*) AS players, avg(retention_1::INTEGER) AS retention_d1,\n avg(retention_7::INTEGER) AS retention_d7, avg(sum_gamerounds) AS mean_rounds,\n median(sum_gamerounds) AS median_rounds, max(sum_gamerounds) AS max_rounds\nFROM cookie_cats GROUP BY version ORDER BY version;\n"
+        "sql": "-- Выполнить для cookie_cats, зарегистрированной из исходного CSV без фильтрации.\nSELECT count(*) AS rows, count(DISTINCT userid) AS unique_users,\n count(*) - count(DISTINCT userid) AS duplicate_or_null_user_rows,\n count(*) FILTER (WHERE userid IS NULL OR version IS NULL OR sum_gamerounds IS NULL\n   OR retention_1 IS NULL OR retention_7 IS NULL) AS rows_with_nulls,\n count(*) FILTER (WHERE version NOT IN ('gate_30', 'gate_40')) AS invalid_versions,\n count(*) FILTER (WHERE sum_gamerounds \u003c 0 OR sum_gamerounds != floor(sum_gamerounds)) AS invalid_rounds\nFROM cookie_cats;\nSELECT version, count(*) AS players, avg(retention_1::INTEGER) AS retention_d1,\n avg(retention_7::INTEGER) AS retention_d7, avg(sum_gamerounds) AS mean_rounds,\n median(sum_gamerounds) AS median_rounds, max(sum_gamerounds) AS max_rounds\nFROM cookie_cats GROUP BY version ORDER BY version;\n",
+        "links": [
+          {
+            "label": "Cookie Cats — Kaggle, arpitdw, version 1",
+            "url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats"
+          }
+        ]
       }
     },
     "cc_thresholds": {
       "rows": [
         {
           "version": "gate_30",
-          "rounds_threshold": 30,
-          "players": 16656,
-          "share": 0.3726174496644295
+          "rounds_threshold": 10,
+          "players": 27865,
+          "share": 0.6233780760626398
         },
         {
           "version": "gate_30",
-          "rounds_threshold": 40,
-          "players": 13566,
-          "share": 0.303489932885906
+          "rounds_threshold": 50,
+          "players": 11329,
+          "share": 0.2534451901565995
+        },
+        {
+          "version": "gate_30",
+          "rounds_threshold": 100,
+          "players": 6168,
+          "share": 0.137986577181208
         },
         {
           "version": "gate_40",
-          "rounds_threshold": 30,
-          "players": 16613,
-          "share": 0.3652091714480424
+          "rounds_threshold": 10,
+          "players": 28087,
+          "share": 0.6174459759502298
         },
         {
           "version": "gate_40",
-          "rounds_threshold": 40,
-          "players": 13827,
-          "share": 0.3039635955945393
+          "rounds_threshold": 50,
+          "players": 11836,
+          "share": 0.2601947723625492
+        },
+        {
+          "version": "gate_40",
+          "rounds_threshold": 100,
+          "players": 6348,
+          "share": 0.1395502209325331
         }
       ],
       "source": {
@@ -254,12 +294,19 @@
           "Все игроки доступной выгрузки; даты наблюдения неизвестны."
         ],
         "caveats": [
-          "Готовые оценки относятся к полной выборке."
+          "Готовые оценки относятся к полной выборке.",
+          "Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено."
         ],
         "evidenceFlow": [
           {
             "title": "Воспроизведение",
             "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
+          }
+        ],
+        "links": [
+          {
+            "label": "Cookie Cats — Kaggle, arpitdw, version 1",
+            "url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats"
           }
         ]
       }
@@ -279,6 +326,7 @@
           "max_rounds_arm": "gate_30",
           "inference_status": "exploratory_conditional_on_valid_assignment",
           "srm_gate_passed": false,
+          "analysis_plan": "reports/analysis_plan.md",
           "baseline_d7": 0.2,
           "absolute_mde": 0.01,
           "alpha": 0.05,
@@ -299,12 +347,19 @@
         "caveats": [
           "Ожидаемый сплит 50/50 не подтверждён логами.",
           "Зрелость D7 неизвестна.",
-          "SRM не устанавливает причину дисбаланса."
+          "SRM не устанавливает причину дисбаланса.",
+          "Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено."
         ],
         "evidenceFlow": [
           {
             "title": "Воспроизведение",
             "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
+          }
+        ],
+        "links": [
+          {
+            "label": "Cookie Cats — Kaggle, arpitdw, version 1",
+            "url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats"
           }
         ]
       }
@@ -2577,7 +2632,7 @@
           "cdf": 0.9876510067114094
         },
         {
-          "version": "gate_30",
+  </script><script type="application/json" data-app-snapshot-chunk>        "version": "gate_30",
           "rounds": 454,
           "cdf": 0.9877181208053691
         },
@@ -2697,7 +2752,7 @@
           "cdf": 0.9892841163310961
         },
         {
-          "version": "gate_30"</script><script type="application/json" data-app-snapshot-chunk>,
+          "version": "gate_30",
           "rounds": 480,
           "cdf": 0.9893288590604027
         },
@@ -5457,7 +5512,7 @@
           "cdf": 0.9591989272131725
         },
         {
-          "version": "gate_40",
+          "</script><script type="application/json" data-app-snapshot-chunk>version": "gate_40",
           "rounds": 250,
           "cdf": 0.9593967772428499
         },
@@ -5578,7 +5633,7 @@
         },
         {
           "version": "gate_40",
-     </script><script type="application/json" data-app-snapshot-chunk>     "rounds": 274,
+          "rounds": 274,
           "cdf": 0.9651564114401284
         },
         {
@@ -8306,7 +8361,7 @@
       "source": {
         "label": "Доли игроков в интервалах по 5 раундов",
         "files": [
-          "cookie_cats.csv"
+  </script><script type="application/json" data-app-snapshot-chunk>        "cookie_cats.csv"
         ],
         "filters": [
           "Все игроки доступной выгрузки; даты наблюдения неизвестны."
@@ -8375,7 +8430,7 @@
         "evidenceFlow": [
           {
             "title": "Воспроизведение",
-            "detail": "Выполнить notebooks/01_cookie_ca</script><script type="application/json" data-app-snapshot-chunk>ts_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
+            "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
           }
         ]
       }
@@ -8816,7 +8871,7 @@ function CookieCats() {
   });
   return jsxRuntime.jsxs('article', { className: "study-page", children: [
     jsxRuntime.jsxs(dataApp.DataComponent, { id: "cc-decision", queryId: "cc_effects", queryIds: ['cc_effects','cc_audit_meta'], kind: "custom", variant: "plain", title: "Cookie Cats: сохранить барьер на уровне 30"      , displayRows: resultRows, sourceRowsByQuery: {cc_effects:effects, cc_audit_meta:metaRows}, children: [
-      jsxRuntime.jsx('p', { className: "decision-summary", 'data-editable-id': "cc-decision-text", 'data-editable-narrative': true, children: "У барьера 40 не наблюдается преимущества. Прежде чем принимать решение по эксперименту, нужно выяснить причину дисбаланса групп и проверить полные окна D7."                     })
+      jsxRuntime.jsx('p', { className: "decision-summary", 'data-editable-id': "cc-decision-text", 'data-editable-narrative': true, children: "По доступной выгрузке перенос барьера на 40 не поддерживается. Сохраняем барьер 30, пока проверяются назначение и полные окна D7; причинная интерпретация отрицательной оценки D7 остаётся условной."                         })
       , jsxRuntime.jsxs('div', { className: "scope-line", children: [jsxRuntime.jsx('span', { children: "Игрок — единица анализа"   }), jsxRuntime.jsx('span', { children: "Срез по всей выгрузке"   }), jsxRuntime.jsx('span', { children: "Даты наблюдения неизвестны"  })]})
     ]})
     , jsxRuntime.jsxs(dataApp.SortableRegion, { id: "cc-metrics", variant: "canvas", columns: 12, spacing: "standard", rows: [{id:'cc-topline',kind:'metrics',items:['cc-players','cc-d7','cc-srm']}], label: "Основные показатели" , children: [
@@ -8846,7 +8901,7 @@ function CookieCats() {
     , jsxRuntime.jsxs(dataApp.Section, { id: "cc-rounds-heading", title: "Насколько устойчив результат по раундам?"    , columns: 2, children: [
       jsxRuntime.jsxs(dataApp.DataComponent, { id: "cc-round-sensitivity", queryId: "cc_sensitivity", kind: "custom", variant: "card", title: "Три сценария обработки хвоста"   , displayRows: roundIntervals, sourceRows: sensitivity, children: [
         jsxRuntime.jsx(IntervalPlot, { rows: roundIntervals, unit: "раунды/игрок",})
-        , jsxRuntime.jsxs('p', { className: "chart-caption", children: ["Максимум контроля — "   , number(meta.max_rounds), " раунда. Без этого наблюдения разность почти исчезает; основной анализ сохраняет всех игроков."            ]})
+        , jsxRuntime.jsxs('p', { className: "chart-caption", children: ["Максимум контроля — "   , number(meta.max_rounds), " раунда. Без этого наблюдения разность почти исчезает. Природа записи не установлена: без сырых событий нельзя исключить бота или ошибку логирования. Основной анализ сохраняет всех игроков; связь с SRM не доказана."                              ]})
       ]})
       , jsxRuntime.jsxs(dataApp.DataComponent, { id: "cc-round-method", queryId: "cc_audit_meta", queryIds: ['cc_audit_meta','cc_sensitivity'], kind: "custom", variant: "card", title: "Как читать чувствительность"  , displayRows: metaRows, sourceRowsByQuery: {cc_audit_meta:metaRows,cc_sensitivity:sensitivity}, children: [
         jsxRuntime.jsxs('p', { className: "method-number", children: [number(meta.bca_low,2), " … "  , number(meta.bca_high,2)]}), jsxRuntime.jsx('p', { className: "chart-caption", children: "Дополнительный BCa-интервал исходной разности, раунды на игрока."      })
@@ -8867,16 +8922,17 @@ function CookieCats() {
     , jsxRuntime.jsx(dataApp.Section, { id: "cc-inference-heading", title: "Точные оценки" , children: 
       jsxRuntime.jsxs(dataApp.DataComponent, { id: "cc-results", queryId: "cc_effects", kind: "table", title: "Эффекты по трём метрикам"   , displayRows: resultRows, sourceRows: effects, children: [
         jsxRuntime.jsx(dataApp.DataTable, { rows: resultRows, columns: columns, searchable: false, label: "Оценки эффектов Cookie Cats"   ,})
-        , jsxRuntime.jsx('p', { className: "chart-caption", children: "BH применяется к трём перестановочным p-значениям; интервалы маргинальные, без одновременного покрытия 95%."           })
+        , jsxRuntime.jsx('p', { className: "chart-caption", children: "Для бинарного удержания среднее равно доле. Бутстрэп и перестановки применены ко всем трём метрикам. D7 — ретроспективно выбранная основная метрика. BH по трём перестановочным p — отдельное исследовательское сравнение; поправка не устраняет выбор гипотез после просмотра данных. Интервалы маргинальные."                                      })
       ]})
     })
     , jsxRuntime.jsxs(dataApp.Section, { id: "cc-methods-heading", title: "Параметры и следующий шаг"   , columns: 2, children: [
       jsxRuntime.jsxs(dataApp.DataComponent, { id: "cc-design", queryId: "cc_audit_meta", kind: "custom", variant: "card", title: "Пример планирования повторного теста"   , displayRows: metaRows, sourceRows: metaRows, children: [
         jsxRuntime.jsxs('dl', { className: "design-list", children: [jsxRuntime.jsx('dt', { children: "Исходное D7 / абсолютный MDE"    }), jsxRuntime.jsxs('dd', { children: [percent(meta.baseline_d7), " / "  , number(meta.absolute_mde*100), " п.п." ]}), jsxRuntime.jsx('dt', { children: "Мощность / двусторонний α"   }), jsxRuntime.jsxs('dd', { children: [number(meta.power*100), "% / "  , number(meta.alpha,2)]}), jsxRuntime.jsx('dt', { children: "Игроков на группу"  }), jsxRuntime.jsx('dd', { children: number(meta.per_arm_n)})]})
-        , jsxRuntime.jsx('p', { className: "chart-caption", children: "Ретроспективная реконструкция. MDE требует обоснования экономикой продукта; нужно полное D7-наблюдение."         })
+        , jsxRuntime.jsx('p', { className: "chart-caption", children: "При MDE 1 п.п. планируется 1 000 дополнительных D7-возвратов на 100 000 игроков. Это допущение, требующее продуктового обоснования. Размер относится только к основной проверке против нуля, без мощности защитных метрик."                             })
       ]})
       , jsxRuntime.jsxs(dataApp.DataComponent, { id: "cc-next-step", queryId: "cc_audit_meta", kind: "custom", variant: "card", title: "Что нужно для решения"   , displayRows: metaRows, sourceRows: metaRows, children: [
-        jsxRuntime.jsxs('ol', { className: "next-list", children: [jsxRuntime.jsx('li', { children: "Подтвердить плановый сплит и сверить назначение с выгрузкой."       }), jsxRuntime.jsx('li', { children: "Проверить окна D7 и происхождение экстремального числа раундов."       }), jsxRuntime.jsx('li', { children: "При необъяснённом дисбалансе повторить эксперимент."    })]})
+        jsxRuntime.jsxs('ol', { className: "next-list", children: [jsxRuntime.jsx('li', { children: "Подтвердить плановый сплит и сверить назначение с выгрузкой."       }), jsxRuntime.jsx('li', { children: "Проверить окна D7 и происхождение экстремального числа раундов."       }), jsxRuntime.jsx('li', { children: "При необъяснённом дисбалансе повторить эксперимент с фиксированным планом."       })]})
+        , jsxRuntime.jsx('p', { children: "Предлагаемые защитные пороги: D1 −0,5 п.п.; средние раунды −5%. Это допущения для будущего теста; безопасность текущими проверками не установлена."                  })
         , jsxRuntime.jsxs('p', { className: "chart-caption", children: ["Бутстрэп: " , number(meta.bootstrap_resamples), " выборок; перестановки: "   , number(meta.permutation_resamples), "; seed "  , meta.seed, "."]})
       ]})
     ]})

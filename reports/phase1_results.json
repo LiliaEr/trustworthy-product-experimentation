@@ -21,5 +21,16 @@
     0.5585528207455098
   ],
   "inference_status": "exploratory_conditional_on_valid_assignment",
-  "srm_gate_passed": false
+  "srm_gate_passed": false,
+  "provenance": {
+    "dataset_url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats",
+    "provider": "Kaggle",
+    "owner": "Arpit Dwivedi (arpitdw)",
+    "version": 1,
+    "license": "Unknown",
+    "metadata_checked_on": "2026-12-04",
+    "metadata_endpoint": "https://www.kaggle.com/api/v1/datasets/view/arpitdw/cokie-cats",
+    "source_attribution": "Download location confirmed by project author; local file has not been byte-compared with a fresh Kaggle download."
+  },
+  "analysis_plan": "reports/analysis_plan.md"
 }

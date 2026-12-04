@@ -148,7 +148,6 @@ def permutation_mean_test(control, treatment, n_resamples=100_000, seed=42):
         extreme = 0
         batch_size = 256
         for offset in range(0, n_resamples, batch_size):
-            # Не храним все перераспределения одновременно.
             draws = rng.multivariate_hypergeometric(
                 counts,
                 len(treatment),

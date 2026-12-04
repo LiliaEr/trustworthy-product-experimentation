@@ -52,6 +52,10 @@ def make_snapshot():
     meta.update(summary['design'])
     meta.update(bca_low=summary['rounds_bca_ci'][0], bca_high=summary['rounds_bca_ci'][1])
     add('audit_meta', [meta], 'Параметры исследования', ['reports/phase1_results.json'], ['Ожидаемый сплит 50/50 не подтверждён логами.', 'Зрелость D7 неизвестна.', 'SRM не устанавливает причину дисбаланса.'])
+    provenance = json.loads((ROOT / 'data/source_metadata.json').read_text(encoding='utf-8'))
+    for query_id, query in queries.items():
+        query['source']['links'] = [{'label': 'Cookie Cats — Kaggle, arpitdw, version 1', 'url': provenance['dataset_url']}]
+        query['source']['caveats'].append('Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено.')
     players = pd.read_csv(ROOT / 'cookie_cats.csv')
     for row in groups:
         group = players.loc[players.version == row['version']]
@@ -88,7 +92,6 @@ def main():
     parser.add_argument('--output', type=Path, default=ROOT/'dashboards/src/data.json')
     args = parser.parse_args()
     snapshot = make_snapshot()
-    # При обновлениях сохраняем идентичность приложения.
     if args.output.exists():
         previous = json.loads(args.output.read_text(encoding='utf-8'))
         for field in ['id', 'legacyPresentationTitle']:

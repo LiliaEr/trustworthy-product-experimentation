@@ -49,10 +49,11 @@ src/data.json              Проверенные строки и происхо
 .venv/bin/python scripts/run_notebook.py
 
 # Собрать витрину по сохранённым результатам, без повторного запуска статистики.
-.venv/bin/python scripts/build_dashboard.py
+.venv/bin/python scripts/build_dashboard.py --data-plugin-root /path/to/data-analytics/version
 ```
 
-Сборщику нужны Node.js и установленный плагин Data. Если они не найдены автоматически:
+Сборщику нужны Node.js в PATH и плагин Data. Задайте путь к плагину через
+`DATA_PLUGIN_ROOT` или аргумент `--data-plugin-root`. Для Node.js вне PATH:
 
 ```bash
 .venv/bin/python scripts/build_dashboard.py --node /path/to/node --data-plugin-root /path/to/data-analytics/version

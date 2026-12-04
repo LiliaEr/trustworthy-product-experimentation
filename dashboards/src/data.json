@@ -3,7 +3,7 @@
   "title": "Продуктовые эксперименты",
   "buildStatus": "complete",
   "status": "reviewed",
-  "generatedAt": "2026-12-03T17:20:23.860298+00:00",
+  "generatedAt": "2026-12-04T11:19:12.820452+00:00",
   "filters": [],
   "queries": {
     "cc_effects": {
@@ -54,12 +54,19 @@
           "Все игроки доступной выгрузки; даты наблюдения неизвестны."
         ],
         "caveats": [
-          "Готовые оценки относятся к полной выборке."
+          "Готовые оценки относятся к полной выборке.",
+          "Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено."
         ],
         "evidenceFlow": [
           {
             "title": "Воспроизведение",
             "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
+          }
+        ],
+        "links": [
+          {
+            "label": "Cookie Cats — Kaggle, arpitdw, version 1",
+            "url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats"
           }
         ]
       }
@@ -94,7 +101,8 @@
           "Все игроки доступной выгрузки; даты наблюдения неизвестны."
         ],
         "caveats": [
-          "Готовые оценки относятся к полной выборке."
+          "Готовые оценки относятся к полной выборке.",
+          "Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено."
         ],
         "evidenceFlow": [
           {
@@ -102,7 +110,13 @@
             "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
           }
         ],
-        "sql": "-- Выполнить для cookie_cats, зарегистрированной из исходного CSV без фильтрации.\nSELECT count(*) AS rows, count(DISTINCT userid) AS unique_users,\n count(*) - count(DISTINCT userid) AS duplicate_or_null_user_rows,\n count(*) FILTER (WHERE userid IS NULL OR version IS NULL OR sum_gamerounds IS NULL\n   OR retention_1 IS NULL OR retention_7 IS NULL) AS rows_with_nulls,\n count(*) FILTER (WHERE version NOT IN ('gate_30', 'gate_40')) AS invalid_versions,\n count(*) FILTER (WHERE sum_gamerounds < 0 OR sum_gamerounds != floor(sum_gamerounds)) AS invalid_rounds\nFROM cookie_cats;\nSELECT version, count(*) AS players, avg(retention_1::INTEGER) AS retention_d1,\n avg(retention_7::INTEGER) AS retention_d7, avg(sum_gamerounds) AS mean_rounds,\n median(sum_gamerounds) AS median_rounds, max(sum_gamerounds) AS max_rounds\nFROM cookie_cats GROUP BY version ORDER BY version;\n"
+        "sql": "-- Выполнить для cookie_cats, зарегистрированной из исходного CSV без фильтрации.\nSELECT count(*) AS rows, count(DISTINCT userid) AS unique_users,\n count(*) - count(DISTINCT userid) AS duplicate_or_null_user_rows,\n count(*) FILTER (WHERE userid IS NULL OR version IS NULL OR sum_gamerounds IS NULL\n   OR retention_1 IS NULL OR retention_7 IS NULL) AS rows_with_nulls,\n count(*) FILTER (WHERE version NOT IN ('gate_30', 'gate_40')) AS invalid_versions,\n count(*) FILTER (WHERE sum_gamerounds < 0 OR sum_gamerounds != floor(sum_gamerounds)) AS invalid_rounds\nFROM cookie_cats;\nSELECT version, count(*) AS players, avg(retention_1::INTEGER) AS retention_d1,\n avg(retention_7::INTEGER) AS retention_d7, avg(sum_gamerounds) AS mean_rounds,\n median(sum_gamerounds) AS median_rounds, max(sum_gamerounds) AS max_rounds\nFROM cookie_cats GROUP BY version ORDER BY version;\n",
+        "links": [
+          {
+            "label": "Cookie Cats — Kaggle, arpitdw, version 1",
+            "url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats"
+          }
+        ]
       }
     },
     "cc_sensitivity": {
@@ -144,12 +158,19 @@
           "Все игроки доступной выгрузки; даты наблюдения неизвестны."
         ],
         "caveats": [
-          "Готовые оценки относятся к полной выборке."
+          "Готовые оценки относятся к полной выборке.",
+          "Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено."
         ],
         "evidenceFlow": [
           {
             "title": "Воспроизведение",
             "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
+          }
+        ],
+        "links": [
+          {
+            "label": "Cookie Cats — Kaggle, arpitdw, version 1",
+            "url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats"
           }
         ]
       }
@@ -174,7 +195,8 @@
           "Все игроки доступной выгрузки; даты наблюдения неизвестны."
         ],
         "caveats": [
-          "Готовые оценки относятся к полной выборке."
+          "Готовые оценки относятся к полной выборке.",
+          "Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено."
         ],
         "evidenceFlow": [
           {
@@ -182,34 +204,52 @@
             "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
           }
         ],
-        "sql": "-- Выполнить для cookie_cats, зарегистрированной из исходного CSV без фильтрации.\nSELECT count(*) AS rows, count(DISTINCT userid) AS unique_users,\n count(*) - count(DISTINCT userid) AS duplicate_or_null_user_rows,\n count(*) FILTER (WHERE userid IS NULL OR version IS NULL OR sum_gamerounds IS NULL\n   OR retention_1 IS NULL OR retention_7 IS NULL) AS rows_with_nulls,\n count(*) FILTER (WHERE version NOT IN ('gate_30', 'gate_40')) AS invalid_versions,\n count(*) FILTER (WHERE sum_gamerounds < 0 OR sum_gamerounds != floor(sum_gamerounds)) AS invalid_rounds\nFROM cookie_cats;\nSELECT version, count(*) AS players, avg(retention_1::INTEGER) AS retention_d1,\n avg(retention_7::INTEGER) AS retention_d7, avg(sum_gamerounds) AS mean_rounds,\n median(sum_gamerounds) AS median_rounds, max(sum_gamerounds) AS max_rounds\nFROM cookie_cats GROUP BY version ORDER BY version;\n"
+        "sql": "-- Выполнить для cookie_cats, зарегистрированной из исходного CSV без фильтрации.\nSELECT count(*) AS rows, count(DISTINCT userid) AS unique_users,\n count(*) - count(DISTINCT userid) AS duplicate_or_null_user_rows,\n count(*) FILTER (WHERE userid IS NULL OR version IS NULL OR sum_gamerounds IS NULL\n   OR retention_1 IS NULL OR retention_7 IS NULL) AS rows_with_nulls,\n count(*) FILTER (WHERE version NOT IN ('gate_30', 'gate_40')) AS invalid_versions,\n count(*) FILTER (WHERE sum_gamerounds < 0 OR sum_gamerounds != floor(sum_gamerounds)) AS invalid_rounds\nFROM cookie_cats;\nSELECT version, count(*) AS players, avg(retention_1::INTEGER) AS retention_d1,\n avg(retention_7::INTEGER) AS retention_d7, avg(sum_gamerounds) AS mean_rounds,\n median(sum_gamerounds) AS median_rounds, max(sum_gamerounds) AS max_rounds\nFROM cookie_cats GROUP BY version ORDER BY version;\n",
+        "links": [
+          {
+            "label": "Cookie Cats — Kaggle, arpitdw, version 1",
+            "url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats"
+          }
+        ]
       }
     },
     "cc_thresholds": {
       "rows": [
         {
           "version": "gate_30",
-          "rounds_threshold": 30,
-          "players": 16656,
-          "share": 0.3726174496644295
+          "rounds_threshold": 10,
+          "players": 27865,
+          "share": 0.6233780760626398
         },
         {
           "version": "gate_30",
-          "rounds_threshold": 40,
-          "players": 13566,
-          "share": 0.303489932885906
+          "rounds_threshold": 50,
+          "players": 11329,
+          "share": 0.2534451901565995
+        },
+        {
+          "version": "gate_30",
+          "rounds_threshold": 100,
+          "players": 6168,
+          "share": 0.137986577181208
         },
         {
           "version": "gate_40",
-          "rounds_threshold": 30,
-          "players": 16613,
-          "share": 0.3652091714480424
+          "rounds_threshold": 10,
+          "players": 28087,
+          "share": 0.6174459759502298
         },
         {
           "version": "gate_40",
-          "rounds_threshold": 40,
-          "players": 13827,
-          "share": 0.3039635955945393
+          "rounds_threshold": 50,
+          "players": 11836,
+          "share": 0.2601947723625492
+        },
+        {
+          "version": "gate_40",
+          "rounds_threshold": 100,
+          "players": 6348,
+          "share": 0.1395502209325331
         }
       ],
       "source": {
@@ -221,12 +261,19 @@
           "Все игроки доступной выгрузки; даты наблюдения неизвестны."
         ],
         "caveats": [
-          "Готовые оценки относятся к полной выборке."
+          "Готовые оценки относятся к полной выборке.",
+          "Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено."
         ],
         "evidenceFlow": [
           {
             "title": "Воспроизведение",
             "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
+          }
+        ],
+        "links": [
+          {
+            "label": "Cookie Cats — Kaggle, arpitdw, version 1",
+            "url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats"
           }
         ]
       }
@@ -246,6 +293,7 @@
           "max_rounds_arm": "gate_30",
           "inference_status": "exploratory_conditional_on_valid_assignment",
           "srm_gate_passed": false,
+          "analysis_plan": "reports/analysis_plan.md",
           "baseline_d7": 0.2,
           "absolute_mde": 0.01,
           "alpha": 0.05,
@@ -266,12 +314,19 @@
         "caveats": [
           "Ожидаемый сплит 50/50 не подтверждён логами.",
           "Зрелость D7 неизвестна.",
-          "SRM не устанавливает причину дисбаланса."
+          "SRM не устанавливает причину дисбаланса.",
+          "Kaggle license: Unknown; источник подтверждён автором проекта, побайтовое сравнение с новой загрузкой не выполнено."
         ],
         "evidenceFlow": [
           {
             "title": "Воспроизведение",
             "detail": "Выполнить notebooks/01_cookie_cats_design_and_audit.ipynb сверху вниз, затем scripts/prepare_dashboard_data.py."
+          }
+        ],
+        "links": [
+          {
+            "label": "Cookie Cats — Kaggle, arpitdw, version 1",
+            "url": "https://www.kaggle.com/datasets/arpitdw/cokie-cats"
           }
         ]
       }

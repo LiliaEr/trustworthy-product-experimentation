@@ -34,7 +34,7 @@ export function CookieCats() {
   });
   return <article className="study-page">
     <DataComponent id="cc-decision" queryId="cc_effects" queryIds={['cc_effects','cc_audit_meta']} kind="custom" variant="plain" title="Cookie Cats: сохранить барьер на уровне 30" displayRows={resultRows} sourceRowsByQuery={{cc_effects:effects, cc_audit_meta:metaRows}}>
-      <p className="decision-summary" data-editable-id="cc-decision-text" data-editable-narrative>У барьера 40 не наблюдается преимущества. Прежде чем принимать решение по эксперименту, нужно выяснить причину дисбаланса групп и проверить полные окна D7.</p>
+      <p className="decision-summary" data-editable-id="cc-decision-text" data-editable-narrative>По доступной выгрузке перенос барьера на 40 не поддерживается. Сохраняем барьер 30, пока проверяются назначение и полные окна D7; причинная интерпретация отрицательной оценки D7 остаётся условной.</p>
       <div className="scope-line"><span>Игрок — единица анализа</span><span>Срез по всей выгрузке</span><span>Даты наблюдения неизвестны</span></div>
     </DataComponent>
     <SortableRegion id="cc-metrics" variant="canvas" columns={12} spacing="standard" rows={[{id:'cc-topline',kind:'metrics',items:['cc-players','cc-d7','cc-srm']}]} label="Основные показатели">
@@ -64,7 +64,7 @@ export function CookieCats() {
     <Section id="cc-rounds-heading" title="Насколько устойчив результат по раундам?" columns={2}>
       <DataComponent id="cc-round-sensitivity" queryId="cc_sensitivity" kind="custom" variant="card" title="Три сценария обработки хвоста" displayRows={roundIntervals} sourceRows={sensitivity}>
         <IntervalPlot rows={roundIntervals} unit="раунды/игрок"/>
-        <p className="chart-caption">Максимум контроля — {number(meta.max_rounds)} раунда. Без этого наблюдения разность почти исчезает; основной анализ сохраняет всех игроков.</p>
+        <p className="chart-caption">Максимум контроля — {number(meta.max_rounds)} раунда. Без этого наблюдения разность почти исчезает. Природа записи не установлена: без сырых событий нельзя исключить бота или ошибку логирования. Основной анализ сохраняет всех игроков; связь с SRM не доказана.</p>
       </DataComponent>
       <DataComponent id="cc-round-method" queryId="cc_audit_meta" queryIds={['cc_audit_meta','cc_sensitivity']} kind="custom" variant="card" title="Как читать чувствительность" displayRows={metaRows} sourceRowsByQuery={{cc_audit_meta:metaRows,cc_sensitivity:sensitivity}}>
         <p className="method-number">{number(meta.bca_low,2)} … {number(meta.bca_high,2)}</p><p className="chart-caption">Дополнительный BCa-интервал исходной разности, раунды на игрока.</p>
@@ -85,16 +85,17 @@ export function CookieCats() {
     <Section id="cc-inference-heading" title="Точные оценки">
       <DataComponent id="cc-results" queryId="cc_effects" kind="table" title="Эффекты по трём метрикам" displayRows={resultRows} sourceRows={effects}>
         <DataTable rows={resultRows} columns={columns} searchable={false} label="Оценки эффектов Cookie Cats"/>
-        <p className="chart-caption">BH применяется к трём перестановочным p-значениям; интервалы маргинальные, без одновременного покрытия 95%.</p>
+        <p className="chart-caption">Для бинарного удержания среднее равно доле. Бутстрэп и перестановки применены ко всем трём метрикам. D7 — ретроспективно выбранная основная метрика. BH по трём перестановочным p — отдельное исследовательское сравнение; поправка не устраняет выбор гипотез после просмотра данных. Интервалы маргинальные.</p>
       </DataComponent>
     </Section>
     <Section id="cc-methods-heading" title="Параметры и следующий шаг" columns={2}>
       <DataComponent id="cc-design" queryId="cc_audit_meta" kind="custom" variant="card" title="Пример планирования повторного теста" displayRows={metaRows} sourceRows={metaRows}>
         <dl className="design-list"><dt>Исходное D7 / абсолютный MDE</dt><dd>{percent(meta.baseline_d7)} / {number(meta.absolute_mde*100)} п.п.</dd><dt>Мощность / двусторонний α</dt><dd>{number(meta.power*100)}% / {number(meta.alpha,2)}</dd><dt>Игроков на группу</dt><dd>{number(meta.per_arm_n)}</dd></dl>
-        <p className="chart-caption">Ретроспективная реконструкция. MDE требует обоснования экономикой продукта; нужно полное D7-наблюдение.</p>
+        <p className="chart-caption">При MDE 1 п.п. планируется 1 000 дополнительных D7-возвратов на 100 000 игроков. Это допущение, требующее продуктового обоснования. Размер относится только к основной проверке против нуля, без мощности защитных метрик.</p>
       </DataComponent>
       <DataComponent id="cc-next-step" queryId="cc_audit_meta" kind="custom" variant="card" title="Что нужно для решения" displayRows={metaRows} sourceRows={metaRows}>
-        <ol className="next-list"><li>Подтвердить плановый сплит и сверить назначение с выгрузкой.</li><li>Проверить окна D7 и происхождение экстремального числа раундов.</li><li>При необъяснённом дисбалансе повторить эксперимент.</li></ol>
+        <ol className="next-list"><li>Подтвердить плановый сплит и сверить назначение с выгрузкой.</li><li>Проверить окна D7 и происхождение экстремального числа раундов.</li><li>При необъяснённом дисбалансе повторить эксперимент с фиксированным планом.</li></ol>
+        <p>Предлагаемые защитные пороги: D1 −0,5 п.п.; средние раунды −5%. Это допущения для будущего теста; безопасность текущими проверками не установлена.</p>
         <p className="chart-caption">Бутстрэп: {number(meta.bootstrap_resamples)} выборок; перестановки: {number(meta.permutation_resamples)}; seed {meta.seed}.</p>
       </DataComponent>
     </Section>

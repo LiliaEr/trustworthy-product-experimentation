@@ -20,7 +20,8 @@ def test_dashboard_preserves_effect_units_and_population(snapshot):
     meta = queries['cc_audit_meta']['rows'][0]
     assert groups.players.sum() == meta['n'] == 90_189
     assert effects.loc['retention_7', 'control'] == pytest.approx(groups.loc['gate_30','retention_d7'])
-    assert effects.loc['retention_7', 'difference'] * 100 == pytest.approx(-.8201298315)
+    d7_difference = effects['difference'].to_numpy(dtype=float)[effects.index.get_loc('retention_7')]
+    assert d7_difference * 100 == pytest.approx(-.8201298315)
     sensitivity = pd.DataFrame(queries['cc_sensitivity']['rows']).set_index('scenario')
     assert sensitivity.loc['all_players','ci_low'] == effects.loc['sum_gamerounds','ci_low']
 

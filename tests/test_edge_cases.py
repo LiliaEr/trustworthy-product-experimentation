@@ -23,7 +23,7 @@ from src.presentation import russian_table
 def test_proportion_against_pearson_and_series_indexes():
     control = pd.Series([1] * 8 + [0] * 12, index=range(20))
     treatment = pd.Series([1] * 16 + [0] * 14, index=range(100, 130))
-    expected = chi2_contingency([[8, 12], [16, 14]], correction=False).pvalue
+    _, expected, _, _ = chi2_contingency([[8, 12], [16, 14]], correction=False)
     assert proportion_test(control, treatment) == pytest.approx(expected)
     assert proportion_test(control.to_numpy(), treatment.to_numpy()) == pytest.approx(expected)
 

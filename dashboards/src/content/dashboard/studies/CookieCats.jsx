@@ -13,8 +13,8 @@ export function CookieCats() {
   const metaRows = reviewedRows('cc_audit_meta');
   const meta = metaRows[0];
   const d7 = effects.find(row => row.metric === 'retention_7');
-  if (!meta || !d7 || groups.length !== 2) return <p role="alert">Не хватает результатов Cookie Cats. Выполните ноутбук и обновите данные витрины.</p>;
   const selected = effects.find(row => row.metric === metric);
+  if (!meta || !d7 || !selected || groups.length !== 2) return <p role="alert">Не хватает результатов Cookie Cats. Выполните ноутбук и обновите данные витрины.</p>;
   const comparison = groups.map(row => ({group: groupNames[row.version], 'Удержание (%)': row[metric === 'retention_7' ? 'retention_d7' : 'retention_d1'] * 100}));
   const allocation = groups.map(row => ({group: groupNames[row.version], players: row.players, share: percent(row.players/meta.n)}));
   const intervals = effects.filter(row => row.metric !== 'sum_gamerounds').map(row => ({label: metricNames[row.metric], effect:row.difference*100, low:row.ci_low*100, high:row.ci_high*100}));

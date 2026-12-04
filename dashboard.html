@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff">
-<meta name="data-app-snapshot-sha256" content="b276c0fe72e2dffa5a5792517e24756c7e4f8ea46e962f2d390d2e8906f365d8">
+<meta name="data-app-snapshot-sha256" content="e1efd08f56286b6049f6180e301bc2eb1672f44b79fb8a56280f3d979d55904f">
 <meta name="data-app-chart-delivery" content="bundled">
 <meta name="data-app-runtime-sha256" content="916b94ce943116be361cec379e4d341661a4f1f18fee2be142cab27bacd2fa02">
 <meta name="data-app-bootstrap" content="deferred-content-v1">
@@ -36,7 +36,7 @@
   "title": "Продуктовые эксперименты",
   "buildStatus": "complete",
   "status": "reviewed",
-  "generatedAt": "2026-12-04T11:19:12.820452+00:00",
+  "generatedAt": "2026-12-04T14:30:49.712166+00:00",
   "filters": [],
   "queries": {
     "cc_effects": {
@@ -8850,8 +8850,8 @@ function CookieCats() {
   const metaRows = reviewedRows('cc_audit_meta');
   const meta = metaRows[0];
   const d7 = effects.find(row => row.metric === 'retention_7');
-  if (!meta || !d7 || groups.length !== 2) return jsxRuntime.jsx('p', { role: "alert", children: "Не хватает результатов Cookie Cats. Выполните ноутбук и обновите данные витрины."          });
   const selected = effects.find(row => row.metric === metric);
+  if (!meta || !d7 || !selected || groups.length !== 2) return jsxRuntime.jsx('p', { role: "alert", children: "Не хватает результатов Cookie Cats. Выполните ноутбук и обновите данные витрины."          });
   const comparison = groups.map(row => ({group: groupNames[row.version], 'Удержание (%)': row[metric === 'retention_7' ? 'retention_d7' : 'retention_d1'] * 100}));
   const allocation = groups.map(row => ({group: groupNames[row.version], players: row.players, share: percent(row.players/meta.n)}));
   const intervals = effects.filter(row => row.metric !== 'sum_gamerounds').map(row => ({label: metricNames[row.metric], effect:row.difference*100, low:row.ci_low*100, high:row.ci_high*100}));

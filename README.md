@@ -1,3 +1,36 @@
+> Phase 1 analytical content below is retained from the public base, including its historical roadmap; its test command now explicitly selects Phase 1 tests. The following Phase 2 status supersedes the older Flood-It “planned, without results” sentence.
+
+## Current public status (2026-12-09)
+
+Inventory, data quality, activity, engagement, sessionization and retention analyses are completed with documented limitations. Funnel definition and Step 2A are completed. Step 2B A-only execution and bounded storage trials are completed. The full exact canonical pipeline is **BLOCKED / NOT VERIFIED**. Modules B/C/D were not executed. Step 2C and attempt reconstruction are not completed; funnel/attempt conversion was not calculated. Flood-It Power BI was not created. Full public end-to-end reproducibility is not established.
+
+Phase 2: [product analysis and F01–F59](reports/phase2_product_analytics_report.md), [public validation and availability](notes/phase2_public_validation_summary.md), [artifact manifest](notes/phase2_artifact_manifest.public.json), [published CSVs](data/processed/phase2/README.md), [BigQuery configuration and execution controls](notes/phase2_bigquery.md).
+
+Phase 2 dependencies: `requirements-phase2.txt`. Execution requires your explicit project configuration, mandatory matching dry run, separate explicit authorization and a maximum 1 GiB per query. No query is authorized by reading this portfolio. Public synthetic tests use generated evidence files with real checksums; private historical validation is a separate explicit opt-in group. See the public validation summary for scope and remaining limitations.
+
+## Public tests and private evidence
+
+In an environment with the existing Phase 1 and Phase 2 dependencies (including pytest, DuckDB and psutil), run all public Python tests with a synthetic project setting; ADC and BigQuery clients in these tests are mocked:
+
+```bash
+FLOODIT_PROJECT_ID=public-test-project PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 \
+  .venv/bin/python -B -m pytest -q -rs -p no:cacheprovider tests
+```
+
+Leave `FLOODIT_PRIVATE_VALIDATION` unset for this public command. Tests generate synthetic CSV/registry/Parquet fixtures only in temporary directories. The completed offline run recorded **210 PASS, 0 FAIL, 1 SKIP, 0 deselected**, plus **38 passing subtests**. The skip is the historical private-evidence test, whose result remains **NOT VERIFIED**; it is not a public pass. This does not establish full public analytical end-to-end reproducibility or fresh-environment installation reproducibility. No dependency installation was performed for this validation.
+
+Private validation is explicitly requested with:
+
+```bash
+FLOODIT_PRIVATE_VALIDATION=1 PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 \
+  .venv/bin/python -B -m pytest -q -p no:cacheprovider \
+  tests/test_phase2_board_screen_sharded.py::PrivateEvidenceTests
+```
+
+This private command **fails** when the required private registry is absent or invalid; it never substitutes a summary, dummy checksum or a successful skip. The private evidence is intentionally excluded from this repository. Do not copy it into the public clone. Full private pipeline validation remains outside the public test result.
+
+---
+
 # Trustworthy Product Experimentation
 
 A reproducible Cookie Cats experiment review: effect estimation, assignment diagnostics and a product decision under incomplete evidence.
@@ -28,7 +61,7 @@ Tested in the existing Python 3.14 environment. From the repository root:
 ```bash
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python -m pytest -q
+.venv/bin/python -m pytest -q tests/test_statistics.py tests/test_edge_cases.py tests/test_dashboard_data.py
 .venv/bin/python scripts/run_notebook.py
 ```
 

@@ -1,0 +1,17 @@
+column_name,data_type,is_nullable,ordinal_position
+event_date,STRING,YES,1
+event_timestamp,INT64,YES,2
+event_name,STRING,YES,3
+event_params,"ARRAY<STRUCT<key STRING, value STRUCT<string_value STRING, int_value INT64, float_value FLOAT64, double_value FLOAT64>>>",NO,4
+event_previous_timestamp,INT64,YES,5
+user_id,STRING,YES,6
+user_pseudo_id,STRING,YES,7
+user_properties,"ARRAY<STRUCT<key STRING, value STRUCT<string_value STRING, int_value INT64, float_value FLOAT64, double_value FLOAT64, set_timestamp_micros INT64>>>",NO,8
+user_first_touch_timestamp,INT64,YES,9
+user_ltv,"STRUCT<revenue FLOAT64, currency STRING>",YES,10
+device,"STRUCT<category STRING, mobile_brand_name STRING, mobile_model_name STRING, mobile_marketing_name STRING, mobile_os_hardware_model STRING, operating_system STRING, operating_system_version STRING, vendor_id STRING, advertising_id STRING, language STRING, is_limited_ad_tracking STRING, time_zone_offset_seconds INT64>",YES,11
+geo,"STRUCT<continent STRING, country STRING, region STRING, city STRING>",YES,12
+app_info,"STRUCT<id STRING, version STRING, install_store STRING, firebase_app_id STRING, install_source STRING>",YES,13
+traffic_source,"STRUCT<name STRING, medium STRING, source STRING>",YES,14
+stream_id,STRING,YES,15
+platform,STRING,YES,16

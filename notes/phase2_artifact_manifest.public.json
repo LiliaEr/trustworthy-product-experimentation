@@ -1,0 +1,800 @@
+{
+  "schema": "phase2.public-artifacts.v1",
+  "counts": {
+    "public_safe": 74,
+    "sanitized": 16,
+    "publication": 6,
+    "private_excluded": 6,
+    "privacy_review_excluded": 11
+  },
+  "checksum_scope": "SHA-256 and size cover published Git blob bytes, including .gitattributes and the public validation summary. Only the manifest self-checksum and self-size are omitted because they are self-referential. Remediated PUBLIC SAFE paths retain their original category and record research source hashes separately.",
+  "artifacts": [
+    {
+      "logical_artifact_id": "sql/phase2/01_table_inventory.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "cc77fcc2f140bd08322ba4c42c6db479123943eb6eb8ed4863c290ec7d1aa3f9",
+      "size_bytes": 273
+    },
+    {
+      "logical_artifact_id": "sql/phase2/02_observation_period.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "7c9e5a1a7f6490daa7ba574adc7741b95a56d6c1ce0ccd4a7ce1898456161b54",
+      "size_bytes": 724
+    },
+    {
+      "logical_artifact_id": "sql/phase2/03_dataset_schema.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "6a1a9d8e977d351d09548a8a5e6de5b00f298bba403f40262f44a505b1181e12",
+      "size_bytes": 322
+    },
+    {
+      "logical_artifact_id": "sql/phase2/04_dataset_overview.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "2ab2b324bc19eeb4d3cf55b2b3e64cead49f812ce87484be274bad655645b8c1",
+      "size_bytes": 430
+    },
+    {
+      "logical_artifact_id": "sql/phase2/05_event_inventory.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "31beaf56e1afa99ec1cc01dfdb52ef252cf8a729e9b46af2e0a5d4d73de3487e",
+      "size_bytes": 303
+    },
+    {
+      "logical_artifact_id": "sql/phase2/06_nested_schema.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "e0ceb33271d8e1bad02be5cf4833d0ddd3b17096281d7d53eb0bcaca2ddf163a",
+      "size_bytes": 208
+    },
+    {
+      "logical_artifact_id": "sql/phase2/07_event_parameter_inventory_sample.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "3864d073dff997a2e6232212019d0fa2c101b002e90b20d91d1c4b8324a3aa10",
+      "size_bytes": 579
+    },
+    {
+      "logical_artifact_id": "sql/phase2/08_schema_consistency.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "ea483f3252d14a0874b19292311a6adb2f22b58da841f8b94087707a93b991f5",
+      "size_bytes": 384
+    },
+    {
+      "logical_artifact_id": "sql/phase2/09_daily_data_quality.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "fcc2e74579cbd07b488dc021494a1107dc82184d46283ca69f3229991f7a5206",
+      "size_bytes": 853
+    },
+    {
+      "logical_artifact_id": "sql/phase2/10_timestamp_quality.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "397674eacdaef05f14ddd44c0aea8c4944cb3d6784ac6e982b271a1db5605084",
+      "size_bytes": 2041
+    },
+    {
+      "logical_artifact_id": "sql/phase2/11_duplicate_candidates.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "2715c528149ea078ea5890f7bd1d18d1ab1b78b13c0d9eb097a8eaff2efa88b9",
+      "size_bytes": 634
+    },
+    {
+      "logical_artifact_id": "sql/phase2/12_cohort_eligibility.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "d6324560b2966f5dedb01a5ed85c75b151cead462295699449bd00204fc014ac",
+      "size_bytes": 3592
+    },
+    {
+      "logical_artifact_id": "sql/phase2/13_event_parameter_coverage.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "47cb4c99507d42cd1cdb93bfe602cae05081ad858200e7f9ec8375263ac3c6b4",
+      "size_bytes": 2798
+    },
+    {
+      "logical_artifact_id": "sql/phase2/14_numeric_parameter_quality.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "46e6c1bfd253f1fe107c752a5a4f27d19e325675550887f068f5ca24122da78e",
+      "size_bytes": 1984
+    },
+    {
+      "logical_artifact_id": "sql/phase2/15_daily_product_metrics.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "9276975aca5ae4132fc07c0fa0f9c284bdc0d45644fdfec44fba37728b4d28ee",
+      "size_bytes": 2859
+    },
+    {
+      "logical_artifact_id": "sql/phase2/16_activity_definition_comparison.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "ea31054592f89a108b61cdd233d8aeabcf830fff233ebb09d2604ae9ad312325",
+      "size_bytes": 4492
+    },
+    {
+      "logical_artifact_id": "sql/phase2/17_event_gap_analysis.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "6b2e89088ce913450d3500a3ae129d0b58a1a70dedfdc64762e349b93e1541d5",
+      "size_bytes": 4125
+    },
+    {
+      "logical_artifact_id": "sql/phase2/18_session_reconstruction.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "0eeee3c6e423f12fefb06d7fa1f1d28d6b60164ed8c2e88ec9cfc5859e33a0d4",
+      "size_bytes": 5505
+    },
+    {
+      "logical_artifact_id": "sql/phase2/19_session_timeout_sensitivity.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "aa4d13a137e5cbf2c67b917b85463b1866907271cf60e3cfdfa5222c82bd8ecc",
+      "size_bytes": 5779
+    },
+    {
+      "logical_artifact_id": "sql/phase2/20_daily_session_metrics.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "dd2f107f61ff29aeae0a82a00fdb6ba0fece9a23829a3d6618799e0318501d38",
+      "size_bytes": 8035
+    },
+    {
+      "logical_artifact_id": "sql/phase2/21_daily_engagement_time.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "11aad08552316ccfb4b609bf11ae7eff060ddf06299153cc8bd24eb36d66691d",
+      "size_bytes": 8411
+    },
+    {
+      "logical_artifact_id": "sql/phase2/22_cohort_anchor_validation.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "4300505847e7e8e238682b4644d60c3c8db4a125b551bc7c821fac112836970f",
+      "size_bytes": 9245
+    },
+    {
+      "logical_artifact_id": "sql/phase2/23_cohort_construction.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "6cec21bbec80d6b4f66584656f5a54e8ddf2082282dfa8cee7fd5e3fb1db6a49",
+      "size_bytes": 4421
+    },
+    {
+      "logical_artifact_id": "sql/phase2/24_cohort_retention.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "52f5afe4d71986dc6c4f23ce4a2b695944fd5bbaa3c44ddb284642da8764580e",
+      "size_bytes": 3820
+    },
+    {
+      "logical_artifact_id": "sql/phase2/25_retention_matrix.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "dea669386ac34a3531b10d7075751ed6fc5b0b9c891507873f359f8197b7476c",
+      "size_bytes": 3918
+    },
+    {
+      "logical_artifact_id": "sql/phase2/26_retention_sensitivity.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "e40deb3ba9089928d2ed44a7dd66a2c654c1f88c045206b46eaa6fce9e1a6350",
+      "size_bytes": 20492
+    },
+    {
+      "logical_artifact_id": "sql/phase2/27_level_identity.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "fd08dacc08f5467872538e3148365da886e5503ca0929848f3895ec0e616f109",
+      "size_bytes": 17407
+    },
+    {
+      "logical_artifact_id": "sql/phase2/28_board_screen_identity.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "6878ff4a66da7b7ce8984990c0a5e5ca6b82df81a3423c9012e5eb32a187f057",
+      "size_bytes": 41191
+    },
+    {
+      "logical_artifact_id": "sql/phase2/28_board_screen_identity_optimized.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "27f18fb1bc0aa09b32f8935ed9db7b780b402cf897b5c186dc06b6626482df2f",
+      "size_bytes": 41242
+    },
+    {
+      "logical_artifact_id": "sql/phase2/28a_board_screen_identity.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "77c8fcb1bc444b53777e1a4675cf991ad42090850b1608642f9fcfbdd1c94767",
+      "size_bytes": 28256
+    },
+    {
+      "logical_artifact_id": "sql/phase2/28b_board_screen_identity.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "5d83da234ac2a1e91d64f427f99bb075665747ccb98835b763764b6e9efac600",
+      "size_bytes": 16636
+    },
+    {
+      "logical_artifact_id": "sql/phase2/28c_board_screen_identity.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "aefe1920bccf5c9b0d4632a9acd0d7e81057525a65cadcf7fd6b3849873b99f4",
+      "size_bytes": 16611
+    },
+    {
+      "logical_artifact_id": "sql/phase2/28d_board_screen_identity.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "a620ff0e032fb21121e9a810d5932df07cbc1a85141a85fdce9afb7a739dd70b",
+      "size_bytes": 28066
+    },
+    {
+      "logical_artifact_id": "sql/phase2/count_events_20180612.sql",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "1cd5cadf4a6f7323190cafbc11107084f41894aa7bba0407ddb1afae6b12562e",
+      "size_bytes": 100
+    },
+    {
+      "logical_artifact_id": "requirements-phase2.txt",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "57f1a4ee70439148cc88739b7ac6675258a027e9cd903bcaa6bb3120506ff993",
+      "size_bytes": 686
+    },
+    {
+      "logical_artifact_id": "scripts/merge_phase2_board_screen_modules.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "c6cc899e844eaa6bd97725cdd3add40fe0e3ccd0ca448a1daf8ebe1700d88cb0",
+      "size_bytes": 4346
+    },
+    {
+      "logical_artifact_id": "scripts/prototype_phase2_board_screen_canonical.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "049f978f50301259689631d82718fabcd2e122025b5cffaf433da17282349b5f",
+      "size_bytes": 19381
+    },
+    {
+      "logical_artifact_id": "scripts/resume_phase2_board_screen_sharded.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "e77b60975ccb3e5489cb99d0abe0c306f77edd54b51f0857b18bd044c0b5ea54",
+      "size_bytes": 3321
+    },
+    {
+      "logical_artifact_id": "scripts/trial_phase2_board_screen_sharded.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "62713a9506945445286d8c6d4f8fc7d34a85dba937acefcd0e6b407e88221e11",
+      "size_bytes": 17224,
+      "research_source_sha256": "b7a0895c795035ecd0b68c781c56e68a489ad61734fc2d35a87ced98a9f33227",
+      "publication_transform": "Public synthetic test isolation and explicit provenance; historical private assertions retained separately"
+    },
+    {
+      "logical_artifact_id": "scripts/validate_phase2_board_screen_gates.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "1c9873081a5b165d7aeef32b8b0f641ba535f35e46e9e61bbb9503d0e5ed88b3",
+      "size_bytes": 6541
+    },
+    {
+      "logical_artifact_id": "scripts/validate_phase2_board_screen_identity.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "7a5d2b7125eead655efa1dbb34256d9dce9c52cde4d02ad376c02e2419b09c71",
+      "size_bytes": 36957,
+      "research_source_sha256": "8b3e2a08cf437f0b8a72865fa7cabc3a6e5a0963d3b2653be500bbe6eacc782b",
+      "publication_transform": "Public synthetic test isolation and explicit provenance; historical private assertions retained separately"
+    },
+    {
+      "logical_artifact_id": "scripts/validate_phase2_board_screen_identity_large.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "79f5150cc3dba3c8493fb836498dc8f4ea040a83f6fed610073f81ca6596eb55",
+      "size_bytes": 23108,
+      "research_source_sha256": "f7341ce3e833904bc8a97653e2ad8b24dd6fcc1162d1c39e514d1b6cb27154b0",
+      "publication_transform": "Public synthetic test isolation and explicit provenance; historical private assertions retained separately"
+    },
+    {
+      "logical_artifact_id": "scripts/validate_phase2_level_identity.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "bf0f00ad1cd94397302de41585561d93050c59c843932d04b2664daea4fdacc9",
+      "size_bytes": 30793
+    },
+    {
+      "logical_artifact_id": "tests/test_floodit_bigquery.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "6f0901a831e41826b8ad0c07419e451d7c5c9325ccb9483b2d670830570d754e",
+      "size_bytes": 6419
+    },
+    {
+      "logical_artifact_id": "tests/test_phase2_level_identity.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "1bb130c39b60c91f3081772506b75d3c199aa9a492b2ae0e418b2c8c4e55ebd9",
+      "size_bytes": 11743
+    },
+    {
+      "logical_artifact_id": "tests/test_phase2_level_identity_registry.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "17db294c0ffbeac5b53e4b9d34b05304374ff44ce1da408c9600816067ec86f3",
+      "size_bytes": 6147
+    },
+    {
+      "logical_artifact_id": "tests/test_phase2_board_screen_canonical.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "9bcdfd54ec2533a2ae3f9e090994d2598bc1acf5850a588c82333f5f87cbc8e1",
+      "size_bytes": 8579
+    },
+    {
+      "logical_artifact_id": "tests/test_phase2_board_screen_gates.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "64ef3f237444455f05a2769f8747f51d3b922f0e680572d1defae0bfa6e11e2e",
+      "size_bytes": 7168
+    },
+    {
+      "logical_artifact_id": "tests/test_phase2_board_screen_identity.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "d21d9f6c4a62e4f159cd933a724dde730ce981ee5a9ce0537d4cf56e0a7b4fcc",
+      "size_bytes": 11529
+    },
+    {
+      "logical_artifact_id": "tests/test_phase2_board_screen_identity_large.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "1774628383fc76eb3e5dfd3e6bcd767f23073941cdc8c5925ced7c2235c53b26",
+      "size_bytes": 4432,
+      "research_source_sha256": "1c0a076e047242cb93df56b6dd466ba62d54c229b50ac7b10c1e2a0222a2e1d9",
+      "publication_transform": "Public synthetic test isolation and explicit provenance; historical private assertions retained separately"
+    },
+    {
+      "logical_artifact_id": "tests/test_phase2_board_screen_identity_validator.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "5aa81b1969a8c9748ffc75809011465a1a365ef968418bcee01e1189c083bf9f",
+      "size_bytes": 11124,
+      "research_source_sha256": "dfef72b180680092f9d1f5d18112ecc6c33555fa09946abb7a5dd1492b729132",
+      "publication_transform": "Public synthetic test isolation and explicit provenance; historical private assertions retained separately"
+    },
+    {
+      "logical_artifact_id": "tests/test_phase2_board_screen_redesign.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "bf790f929adf9377ef33761a0519117d9a71da7395709afc99bb614fbd5893b6",
+      "size_bytes": 6811
+    },
+    {
+      "logical_artifact_id": "tests/test_phase2_board_screen_sharded.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "5d648078b8300c5a2c5532562ef9d9e4f5c2b19b3c9c02c0075aa59b6b91a4cc",
+      "size_bytes": 6350,
+      "research_source_sha256": "cb140da0b45d873e23d40525a12e843268ac6227695477459a55aee9ea851933",
+      "publication_transform": "Public synthetic test isolation and explicit provenance; historical private assertions retained separately"
+    },
+    {
+      "logical_artifact_id": "tests/test_phase2_board_screen_sharded_compare.py",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "7b96957886c204a2dbdf631eebecdc0faaae22303faec893ed15a0365613ae6f",
+      "size_bytes": 1646
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/01_table_inventory.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "dfa23268a7863f007a48b0f48404b9ea6817ebd8d3c5677186bca55060c7a065",
+      "size_bytes": 3215,
+      "row_count": 114
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/02_observation_period.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "e0d8409c2be337ef980204de65878cc74bf7c493d783c4d4798fba0bd46b00ae",
+      "size_bytes": 126,
+      "row_count": 1
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/03_dataset_schema.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "88249ec5f5c78a7819cb226bb017dfc103d1f6049c85061503c68cbd675113e3",
+      "size_bytes": 1299,
+      "row_count": 16
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/04_dataset_overview.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "4fbe933ea515a8561bf09d8fffda7e39fafbbe754514bc65aa6ba2642ec73b36",
+      "size_bytes": 152,
+      "row_count": 1
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/06_nested_schema.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "155d4ffc63bdfe04801b814ea1ba24a41b923defae8d578a4bd73f3c18e86a83",
+      "size_bytes": 3217,
+      "row_count": 55
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/08_schema_consistency.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "6018341a0b540b4b442047ab358bb5a2c9eba472c1c02934ccbdf455251df012",
+      "size_bytes": 2427,
+      "row_count": 23
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/09_daily_data_quality.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "f359f4d4daa9a17e7f2f28e3ebf60e544e42fc451a2d695f343af6f4a36492ad",
+      "size_bytes": 3858,
+      "row_count": 114
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/10_timestamp_quality.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "28ad02766066b18f8512072aef63e8fc6e8613c31dcd19259c0e728a29ec9b1a",
+      "size_bytes": 596,
+      "row_count": 1
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/11_duplicate_candidates.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "c8882c6ed9f8a65572354eed2d8977616cb46c962338d701958e404a42ca3278",
+      "size_bytes": 109,
+      "row_count": 1
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/15_daily_product_metrics.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "23633b81d162b977e7ef46bffe4927e2413ce0938795dbfa12bb224679df85fc",
+      "size_bytes": 11670,
+      "row_count": 114
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/16_activity_definition_comparison.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "d511b258da471192e41ec8f7326c308d4648c5474fad25d5b58ff7fb66feba5d",
+      "size_bytes": 20006,
+      "row_count": 114
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/17_event_gap_analysis.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "fa232724e950e50dd0fbb589c4ebb97d32306579facd53bf3e8e9910fe025384",
+      "size_bytes": 919,
+      "row_count": 3
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/18_session_reconstruction.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "23e39aacc151577b2c35ee994914597839d9a4684af8b46deb5e2d227a5fb18c",
+      "size_bytes": 1101,
+      "row_count": 3
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/19_session_timeout_sensitivity.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "020eec39cf4ede4bb3ef8f40bfc7179dd790c58df99cde31fe929d2da3daa769",
+      "size_bytes": 2386,
+      "row_count": 9
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/22_cohort_anchor_validation.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "d326b2e1a6b94503aee148283e97aaf9b6ca3835c703eb3f4326d53aeb36f541",
+      "size_bytes": 360839,
+      "row_count": 1
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/23_cohort_construction.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "5901bbb8f2003e294adf51f4ba26d2128d8392a771c3b84133a2d569e6647b93",
+      "size_bytes": 8286,
+      "row_count": 114
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/24_cohort_retention_summary.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "11b8015510ad485fb1ae056dc6ca35d79688a8bd2ac00d627958f892cc321ec8",
+      "size_bytes": 1599,
+      "row_count": 18
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/25_retention_curve_summary.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "6d2375faa9d52a95c5b02fbac6570bf023a89a3409db7145e22dc13b40faaf2b",
+      "size_bytes": 15194,
+      "row_count": 186
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/26_retention_sensitivity.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "cfead13d77bb26f0f553a7004571e327276f7e1ac0e3a9217194d7486098a4e3",
+      "size_bytes": 42932,
+      "row_count": 288
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/26_retention_sensitivity_comparison.csv",
+      "category": "PUBLIC SAFE",
+      "availability_status": "published",
+      "sha256": "4597604161fb4bf820074bad7d8d64c6f1f7d9c82f5b5b49156b14247a08a4fd",
+      "size_bytes": 40081,
+      "row_count": 117
+    },
+    {
+      "logical_artifact_id": "notes/phase2_activity_definitions.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "165aa2a0d84d1327537520edd449563598a0f9725f67edc3a0414edb77b3f943",
+      "size_bytes": 18528
+    },
+    {
+      "logical_artifact_id": "notes/phase2_bigquery.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "0e3982be9b9462aa76677e58e26405fa8f4c6615e7820372198dff60a16ba843",
+      "size_bytes": 10522
+    },
+    {
+      "logical_artifact_id": "notes/phase2_board_screen_identity_preparation.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "5cd20e4a76c56e9056b02b828ba83947171512dcc35eba4ec61203a1db7cc2fb",
+      "size_bytes": 254445
+    },
+    {
+      "logical_artifact_id": "notes/phase2_cohort_methodology.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "1dcdb515e33b5ab3a7dfe82f9135e02c5259363f2cc3c0b28802290f7874995c",
+      "size_bytes": 211907
+    },
+    {
+      "logical_artifact_id": "notes/phase2_cohort_retention_validation.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "ded468d6f04c001496210bfe87c4f0ddd7fac6d7f0aba90a765f18ede8b5b213",
+      "size_bytes": 112690
+    },
+    {
+      "logical_artifact_id": "notes/phase2_data_dictionary.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "09cfeefcc61de9158c2d85253b8696ac036ae078c817be5c4580d25311334c05",
+      "size_bytes": 54194
+    },
+    {
+      "logical_artifact_id": "notes/phase2_data_quality_report.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "a140384561e89e124efc19af7856a3c91402b3887b24c5bac98714e007259112",
+      "size_bytes": 16731
+    },
+    {
+      "logical_artifact_id": "notes/phase2_engagement_sessionization_validation.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "b31c8684ef678830e2d3cb089344916e1643760a66b222ce0fa26c4cbd7ac273",
+      "size_bytes": 47933
+    },
+    {
+      "logical_artifact_id": "notes/phase2_event_taxonomy.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "8b251c0ed2aeed800e5b2f842957f8149c86f78032cae79fe95bd75dff568f14",
+      "size_bytes": 13775
+    },
+    {
+      "logical_artifact_id": "notes/phase2_funnel_methodology.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "738127ffe8682302fd0c72c2f35773ba7c5e10d5ac525dd7f49abddf87a8f77e",
+      "size_bytes": 83454
+    },
+    {
+      "logical_artifact_id": "notes/phase2_level_identity_preparation.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "c3da2a2e421c2c80d4fd26bf8e1c6790f9c94c466b383d9476e8457450f42e1a",
+      "size_bytes": 66671
+    },
+    {
+      "logical_artifact_id": "notes/phase2_metric_definitions.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "6e83afa919cb69bede1dba215bbd0063ffb3795e188b8321160dac8f9889bb32",
+      "size_bytes": 87149
+    },
+    {
+      "logical_artifact_id": "notes/phase2_progress.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "e3e89e006005b33a4d9083e86c04537ed9543f023b4ff6de70fe63a0733cf4f3",
+      "size_bytes": 177659
+    },
+    {
+      "logical_artifact_id": "notes/phase2_sessionization.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "4c1dfb3c9a1342a015da88acf9bd6b64fb9ec52ddc73f90efc305e0e9d26220f",
+      "size_bytes": 108945
+    },
+    {
+      "logical_artifact_id": "src/floodit_bigquery.py",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "c5409b7cd22c23f46d512e2bd471baa2b9dce766f091c7851c7357eade4c746b",
+      "size_bytes": 6145
+    },
+    {
+      "logical_artifact_id": "reports/phase2_product_analytics_report.md",
+      "category": "PUBLIC AFTER SANITIZATION",
+      "availability_status": "published",
+      "sha256": "c077b92c790c1570c430ab71d82a98fcff954612c630c4fc0a6e56be3bebd098",
+      "size_bytes": 176278
+    },
+    {
+      "logical_artifact_id": "README.md",
+      "category": "PUBLICATION",
+      "availability_status": "published",
+      "sha256": "c65ea5db457ce6bd4df0207723176c28888a2f07a0786a678a21829a68ae3cb1",
+      "size_bytes": 7482
+    },
+    {
+      "logical_artifact_id": ".gitignore",
+      "category": "PUBLICATION",
+      "availability_status": "published",
+      "sha256": "a827438afbaaceb365fa57155a29666d07712a3df40a7b2a04f3dc2b056cd215",
+      "size_bytes": 1544
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/README.md",
+      "category": "PUBLICATION",
+      "availability_status": "published",
+      "sha256": "3637ef84747353599f71be632b65c797348ebf34350e40d4d7c7031577b2bc5e",
+      "size_bytes": 1387
+    },
+    {
+      "logical_artifact_id": "notes/phase2_public_validation_summary.md",
+      "category": "PUBLICATION",
+      "availability_status": "published",
+      "sha256": "b68c1c3a228ac21009aa2a6d0f284118a4762c49855174396714a9d22250ec3d",
+      "size_bytes": 12242
+    },
+    {
+      "logical_artifact_id": "notes/phase2_artifact_manifest.public.json",
+      "category": "PUBLICATION",
+      "availability_status": "published"
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/28a_board_screen_identity.csv",
+      "category": "PRIVATE ONLY",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "notes/phase2_board_screen_canonical_prototype.json",
+      "category": "PRIVATE ONLY",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "notes/phase2_board_screen_identity_execution_receipt.json",
+      "category": "PRIVATE ONLY",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "notes/phase2_board_screen_identity_validation_registry.json.gz",
+      "category": "PRIVATE ONLY",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "notes/phase2_board_screen_sharded_trial.json",
+      "category": "PRIVATE ONLY",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "notes/phase2_board_screen_sharded_trial_review.json",
+      "category": "PRIVATE ONLY",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/05_event_inventory.csv",
+      "category": "PRIVACY REVIEW REQUIRED",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/07_event_parameter_inventory_sample.csv",
+      "category": "PRIVACY REVIEW REQUIRED",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/12_cohort_eligibility.csv",
+      "category": "PRIVACY REVIEW REQUIRED",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/13_event_parameter_coverage.csv",
+      "category": "PRIVACY REVIEW REQUIRED",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/14_numeric_parameter_quality.csv",
+      "category": "PRIVACY REVIEW REQUIRED",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/20_daily_session_metrics.csv",
+      "category": "PRIVACY REVIEW REQUIRED",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/21_daily_engagement_time.csv",
+      "category": "PRIVACY REVIEW REQUIRED",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/24_cohort_retention.csv",
+      "category": "PRIVACY REVIEW REQUIRED",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/25_retention_matrix.csv",
+      "category": "PRIVACY REVIEW REQUIRED",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "data/processed/phase2/27_level_identity.csv",
+      "category": "PRIVACY REVIEW REQUIRED",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": "notes/phase2_level_identity_validation_registry.json.gz",
+      "category": "PRIVACY REVIEW REQUIRED",
+      "availability_status": "excluded; unavailable in public repository"
+    },
+    {
+      "logical_artifact_id": ".gitattributes",
+      "category": "PUBLICATION",
+      "availability_status": "published",
+      "sha256": "5764135f2ef029d104e2819aa2b4d773ba49be02599058c2b457fff1541b041c",
+      "size_bytes": 94
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+total_events,unique_users,missing_user_ids,unique_event_types,observed_days,first_event_date,last_event_date
+5700000,15175,0,37,114,20180612,20181003

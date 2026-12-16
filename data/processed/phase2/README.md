@@ -7,3 +7,8 @@ These are selected aggregate evidence, not a complete source-data or validation 
 ## Current public status (2026-12-09)
 
 Inventory, data quality, activity, engagement, sessionization and retention analyses are completed with documented limitations. Funnel definition and Step 2A are completed. Step 2B A-only execution and bounded storage trials are completed. The full exact canonical pipeline is **BLOCKED / NOT VERIFIED**. Modules B/C/D were not executed. Step 2C and attempt reconstruction are not completed; funnel/attempt conversion was not calculated. Flood-It Power BI was not created. Full public end-to-end reproducibility is not established.
+
+
+## Recorded-open activation checkpoint
+
+CSV29 has two horizon-specific aggregate rows; exact minimum/maximum delays are intentionally omitted from the public derivative. CSV30 has three rows (all and two disjoint earlier-G strata); do not sum all three denominators. Derived CSV30 reproduces gain formulas from aggregate counts. No CSV31 exists: SQL31 is COST-BLOCKED and was not executed. See [public evidence and limits](../../../notes/phase2_intermediate_publication.md).

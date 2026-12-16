@@ -1,3 +1,5 @@
+> Historical 2026-12-09 snapshot validation retained below. For the 2026-12-16 checkpoint see [current public summary](phase2_intermediate_publication.md). Earlier pass counts are historical, not this checkpoint's test totals.
+
 # Phase 2 public validation summary
 
 Prepared 2026-12-09 from the approved 95-path whitelist. This is a publication and transfer validation record, not a new analytical audit. Public base: `d7aa048131b016b8b051387718fbfa128355691b`; branch: `public/phase2-portfolio`.

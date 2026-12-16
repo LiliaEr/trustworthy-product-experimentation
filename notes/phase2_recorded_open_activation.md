@@ -1,0 +1,3 @@
+# SQL29 — Recorded first-open activation
+
+COMPLETE within recorded-data scope. Earliest recorded first_open across retained history precedes entry filtering. Entry UTC interval[2018-06-13,2018-10-03); horizons 24h/7d; require entry+W<=upper bound. Starts are level_start or level_start_quickplay with entry<t<entry+W. Repeats never re-anchor; entry ties do not activate; invalid-open users excluded conservatively. All 16 registered G events define earlier gameplay. Aggregate counts/rates/mean delays are retained in CSV 29; exact minima/maxima withheld. SQL code and generated tests preserve boundary definitions. See F60–F62 and the intermediate publication summary for private evidence limits.

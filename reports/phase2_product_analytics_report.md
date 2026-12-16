@@ -1,3 +1,5 @@
+> Current intermediate checkpoint (2026-12-16): SQL29–30 COMPLETE within recorded-open scope; F60–F65 appended. SQL31 COST-BLOCKED, NOT EXECUTED. Exact SQL29 extreme delays withheld in the public derivative. Prior F01–F59 are unchanged from the sanitized public snapshot.
+
 # Phase 2 Product Analytics Report — Flood-It!
 
 ## Current public status (2026-12-09)
@@ -1233,3 +1235,82 @@ Monthly ID→class counterpart sets have zero changes among20 Normal,192 Quickpl
 The strict G06/G07 all-population equalities fail in relevant contexts, but remain sufficient rather than necessary lookup conditions: all ID-valid events are joint-valid with class,and with board in Quickplay. That one-sided relation eligibility passes; it does not rescue the observed ID→board FD failures. A numeric-only full D lookup is rejected for the evaluated family/event/month designs. A screen/class-only factorization is merely a potential partial component,subject to exact JOIN/user-field/source/cost validation. Full exact pipeline stays BLOCKED / NOT VERIFIED. Alternative exact board/user association design or separately approved consistent private staging requires architectural review; no staging was performed or shown mandatory/feasible by A alone.
 
 Source: CSV28A relation_pair,relation_summary,global_dependency,global_temporal with exact raw/normalized and temporal-set reconstruction. A contains no user-scoped metrics; no claim about boards per user,screen reuse across users,repeated starts per user-board,user-scoped FD,sessions or attempts is made. F01–F57 preserved verbatim. No B/C/D,Step2C,PowerBI,git add/commit/push.
+
+
+## Phase 2.7 — SQL29 executed recorded activation (2026-12-14)
+
+### F60. Most mature recorded-open identifiers have a later recorded gameplay start
+
+| Horizon | Eligible IDs | Activated IDs | Activation | No recorded activation | Recorded drop-off |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 24 hours | 4,159 | 3,435 | 82.591969% | 724 | 17.408031% |
+| 7 days | 3,921 | 3,296 | 84.060189% | 625 | 15.939811% |
+
+Entry is earliest recorded first_open across all available source history, then filtered to UTC [2018-06-13,2018-10-03). Follow-up is mature only when entry+W<=upper bound; only entry<t<entry+W starts (Normal or Quickplay) qualify. No repeated-open re-anchoring. Of 12,662 IDs in the selected open/G event population, 8,343 have no open: **12,662−8,343=4,319**, matching accepted SQL05/22. Of these, 101 are outside the entry boundary; 59/297 are immature; 4,159/3,921 are eligible. No invalid open timestamps were observed. The selected ID population is narrower than all 15,175 source IDs and is not an acquisition denominator.
+
+The 7-day rate is +1.468220 percentage points higher but excludes 238 additional recent entries; its lower activated count is compatible with that restriction. No common-population 24-hour count was exported. Do not infer the number activating between day 1 and day 7, or attribute the rate difference to the longer window alone. Technical recorded-data calculation VERIFIED; true acquisition and representative product activation remain unestablished. Recorded drop-off means no qualifying observed start, not actual abandonment.
+
+### F61. Earlier gameplay prevents treating recorded first_open as a clean acquisition anchor
+
+Earlier registered G activity precedes first_open for **1,976/4,159 (47.511421%)** of 24-hour eligible IDs and **1,870/3,921 (47.691915%)** of 7-day eligible IDs. The G definition includes all 16 registered gameplay events, not just starts. Earlier-gameplay users remain in the declared denominator. Three eligible IDs have repeated first_open emissions in each horizon, with three excess emissions; these reconcile to 4,322 opens across 4,319 IDs in accepted SQL22. No repeated earliest-open timestamps, entry-time gameplay-start ties, invalid start timestamps or earliest later starts exactly at the deadline were observed in either eligible population. This is not a claim that no other event ties or boundary events exist. No earlier-gameplay-versus-activation cross-tab was exported, so no clean-anchor activation rate can be derived. Unknown capture and source selection remain.
+
+### F62. Observed activation delays describe only activated IDs in each horizon
+
+| Horizon | Minimum seconds | Mean seconds | Maximum seconds |
+| --- | ---: | ---: | ---: |
+| 24 hours | Withheld extreme | 975.043167 | Withheld extreme |
+| 7 days | Withheld extreme | 6,791.289901 | Withheld extreme |
+
+Means are approximately 16.25 minutes and 1.886 hours, conditional on recorded activation and on each horizon's distinct eligible population. Every observed delay is positive and strictly below its deadline. These are elapsed recorded timestamps, not active time, person-level onboarding speed or a median. No percentile, mode split or common-population delay distribution was exported. Neither a large maximum nor conditional mean identifies a causal onboarding bottleneck.
+
+**Evidence and validation for F60–F62:** [SQL29](../sql/phase2/29_recorded_open_activation.sql), [two-row aggregate CSV](../data/processed/phase2/29_recorded_open_activation.csv), [execution receipt — private/unavailable evidence](../notes/phase2_intermediate_publication.md), [29-check validation ledger — private/unavailable evidence](../notes/phase2_intermediate_publication.md), [offline validator — private/unavailable evidence](../notes/phase2_intermediate_publication.md), [methodology/results](../notes/phase2_recorded_open_activation.md). Five generated-data SQL tests PASS; 29 aggregate/provenance checks PASS. Aggregate checks validate schema, counts, partitions, rates, lag bounds and retained baselines; individual chronology/maturity relies on the approved SQL predicates and synthetic boundary cases, not independent per-ID re-observation. Cross-query marginal agreement is not immutable snapshot proof.
+
+One fresh mandatory Dry Run and exactly one analytical execution: estimate/processed **332,489,198 bytes**, billed volume **333,447,168 bytes**, cap **1,073,741,824 bytes**, US, cache disabled. Job `[execution identifier omitted]`. Billed bytes do not establish monetary cost. No raw identifiers exported; aggregate-only outputs still require public-release review. No additional analytical query or native/stress action occurred. Prior F01–F59 preserved.
+
+Next prioritized task: separately authorize preparation of a minimal aggregate **common 7-day-mature population** comparison, with 24-hour/7-day nested activation counts and earlier-gameplay strata. This would separate population composition from additional recorded starts without attempting the full identity pipeline. No new query is authorized here.
+
+
+## Phase 2.7 — SQL30 common-population and stratified recorded activation (2026-12-16)
+
+### F63. Extending the observed window adds 67 recorded activations on a fixed population
+
+| Stratum | Eligible IDs | 24h activated | 24h rate | 7d activated | 7d rate | Additional IDs | Absolute gain pp | Relative gain | Conditional late activation |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| All | 3,921 | 3,229 | 82.351441% | 3,296 | 84.060189% | 67 | 1.708748 | 2.074946% | 9.682081% |
+| Recorded earlier gameplay | 1,870 | 1,656 | 88.556150% | 1,686 | 90.160428% | 30 | 1.604278 | 1.811594% | 14.018692% |
+| No recorded earlier gameplay | 2,051 | 1,573 | 76.694295% | 1,610 | 78.498294% | 37 | 1.803998 | 2.352193% | 7.740586% |
+
+Absolute count gain=A7−A24; absolute rate gain=100×(A7−A24)/N percentage points; relative gain=(A7−A24)/A24; conditional late activation=(A7−A24)/(N−A24). The latter is observed late activation among IDs without a qualifying start by 24h, not among all IDs. Additional starts lie in [24h,168h); a start exactly at 24h qualifies only at 7d, one exactly at 7d does not. No outcome is imputed to an unobserved event.
+
+The 7d population and 3,296 activated/625 nonactivated IDs reconcile exactly to SQL29. SQL29's native 24h result had 4,159 eligible/3,435 activated; SQL30's common population excludes 238 of those eligible IDs and 206 of their observed 24h activations. This is aggregate subset reconciliation, not independent per-ID membership proof. The correct fixed-population gain is +1.708748pp; SQL29's +1.468220pp native-population comparison was composition-confounded and is not superseded as a historical calculation.
+
+### F64. Recorded earlier-gameplay strata have different activation patterns
+
+| Stratum | 24h recorded nonactivation | 24h drop-off | 7d recorded nonactivation | 7d drop-off |
+| --- | ---: | ---: | ---: | ---: |
+| All | 692 | 17.648559% | 625 | 15.939811% |
+| Recorded earlier gameplay | 214 | 11.443850% | 184 | 9.839572% |
+| No recorded earlier gameplay | 478 | 23.305705% | 441 | 21.501706% |
+
+Earlier-gameplay activation exceeds no-recorded-earlier-gameplay activation by **11.861854pp at 24h** and **11.662134pp at 7d**. These are descriptive associations, not causal effects or evidence that earlier gameplay improves onboarding. Absence of recorded earlier gameplay does not identify confirmed new users; capture, selection, prior unobserved history and identity limitations persist. Both strata retain SQL29's earliest recorded-open anchor and 16-event G definition. Zero nesting violations; stratum denominators and additive outcomes sum exactly to all. The all row overlaps its two strata and must not be added to them. Recorded drop-off is absence of a qualifying recorded start, not actual abandonment.
+
+### F65. Exact conditional delay quantiles show fast recorded starts with a longer upper tail
+
+All values below are **seconds**, conditional on recorded activation inside the specified horizon:
+
+| Stratum | Horizon | Median | P75 | P90 | P95 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| All | 24h | 30.120005 | 58.552001 | 101.919008 | 206.272225 |
+| All | 7d | 30.966007 | 60.988753 | 118.729071 | 2,499.028007 |
+| Recorded earlier gameplay | 24h | 23.832512 | 55.329504 | 107.584013 | 163.556511 |
+| Recorded earlier gameplay | 7d | 24.433009 | 57.442513 | 119.224062 | 266.964005 |
+| No recorded earlier gameplay | 24h | 36.665009 | 60.953004 | 92.978002 | 587.599013 |
+| No recorded earlier gameplay | 7d | 37.626008 | 64.058508 | 115.115213 | 8,693.321155 |
+
+SQL uses exact continuous PERCENTILE_CONT with NULL exclusion and linear interpolation at p×(n−1), not approximate quantiles or nearest ranks. Float arithmetic can round interpolated values, which need not equal an observed delay. Pooled quantiles are calculated directly, not averaged from strata. Each horizon has the same eligible IDs but a different activated delay population. All quantiles are finite, ordered, positive and strictly within the applicable deadline. The 7d pooled median is ~31 seconds, P95 ~41.65 minutes; no-recorded-earlier-G 7d P95 is ~2.415 hours, versus ~4.45 minutes with earlier G. This is not a causal delay difference, active play time, a survival curve or a percentile of every eligible ID. Nonactivated IDs are not assigned zero/deadline values. Small changes in activated membership can change the upper tail; no individual trajectory or statistical significance is inferred.
+
+**Validation and evidence for F63–F65:** [SQL30](../sql/phase2/30_common_population_activation.sql), [aggregate CSV](../data/processed/phase2/30_common_population_activation.csv), [locally derived gains](../data/processed/phase2/30_common_population_activation_derived.csv), [execution receipt — private/unavailable evidence](../notes/phase2_intermediate_publication.md), [31-check ledger — private/unavailable evidence](../notes/phase2_intermediate_publication.md), [offline validator — private/unavailable evidence](../notes/phase2_intermediate_publication.md), [methodology](../notes/phase2_common_population_activation.md). All31 checks PASS; completed five-test preparation evidence reused without rerun. Checks cover schema/hash/cap, SQL29 reconciliation, nested counts, rates/drop-off/gains, additive strata and quantile ordering/window bounds. Individual chronology and exact order statistics cannot be independently recomputed from aggregate exports; reviewed SQL and prior synthetic tests establish method scope. Matching marginals do not establish atomic source snapshot identity.
+
+One fresh mandatory Dry Run and exactly one authorized analytical execution: estimate/processed **332,489,198 bytes**, billed **333,447,168 bytes**, cap **1,073,741,824 bytes**, US, cache disabled. Job `[execution identifier omitted]`. Billed bytes do not establish monetary cost. No raw identifiers exported; privacy/public-release review remains separate. No additional analytical query occurred.
+
+**Readiness:** recorded-open activation is ready to close within this declared recorded-data scope, pending owner review. Broader acquisition, abandonment and attempt-conversion claims remain unsupported. Next priority is separately authorized preparation of a **Normal-mode first-start→later same-numeric-level completion recorded-ID path**, reusing SQL27 evidence and testing direct level extraction, missingness, repeated starts, strict chronology and mature follow-up. Numeric level identifies a content label candidate, not an attempt. Do not execute a new query or infer completion semantics before its own review.

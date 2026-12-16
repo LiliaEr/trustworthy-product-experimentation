@@ -1,0 +1,41 @@
+{
+  "schema": "activation.public-evidence.v1",
+  "scope": "Public aggregates and scoped recorded research summaries; no private receipts or source snapshot certification",
+  "sql29": {
+    "first_open_ids": 4319,
+    "earlier_gameplay_7d_ids": 1870,
+    "selected_source_events": 1878568,
+    "synthetic_tests_recorded": 5,
+    "aggregate_checks_recorded": 29,
+    "processed_bytes": 332489198,
+    "billed_bytes": 333447168,
+    "public_omitted_columns": [
+      "activation_seconds_min",
+      "activation_seconds_max"
+    ]
+  },
+  "sql30": {
+    "synthetic_tests_recorded": 5,
+    "aggregate_checks_recorded": 31,
+    "processed_bytes": 332489198,
+    "billed_bytes": 333447168
+  },
+  "sql31": {
+    "analytical_execution": false,
+    "original_estimated_bytes": 1130801168,
+    "revised_estimated_bytes": 1130801168,
+    "reduction_percent": 0,
+    "cap_bytes": 1073741824,
+    "status": "COST-BLOCKED",
+    "synthetic_cases_recorded": 13
+  },
+  "published_file_hashes": {
+    "sql/phase2/29_recorded_open_activation.sql": "e37823e0ab502917556a42fd46c15ffc3da633c139d5d9f0508089a5629d0670",
+    "sql/phase2/30_common_population_activation.sql": "35f6e98ff84998d0de871c9a68156f807c64c88e7c859d6e3a4fae920b9133ab",
+    "sql/phase2/31_normal_same_level_sequences_pre_optimization.sql": "b10e5000aae6962535e4d72a2ffdc977e2970029bcee3e51a3f4ce1978c73b4d",
+    "sql/phase2/31_normal_same_level_sequences.sql": "e11b72a1dc9af82a31cedda725041d66a573f25afdfc3c09e57ba1b12aa1aeeb",
+    "data/processed/phase2/30_common_population_activation.csv": "e1fb350d6e0e08f088b733510f408bd2552b652cd8252c7a26aaac3ca800c333",
+    "data/processed/phase2/30_common_population_activation_derived.csv": "163e936ac94b89df55f6e673c76f2ea2e05b9453b6283a08298a0f746c7e2b88",
+    "data/processed/phase2/29_recorded_open_activation.csv": "6a0c90f1519027de8f2aedf5f55b70cab2cae17947f24bb67e8c41ad7683a750"
+  }
+}

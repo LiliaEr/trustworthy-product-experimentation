@@ -1,0 +1,4 @@
+stratum,absolute_incremental_users,absolute_gain_percentage_points,relative_gain_fraction,conditional_late_activation_fraction
+all,67,1.7087477684264218,0.020749458036543822,0.0968208092485549
+no_recorded_earlier_gameplay,37,1.8039980497318382,0.023521932612841703,0.07740585774058577
+recorded_earlier_gameplay,30,1.6042780748663101,0.018115942028985508,0.14018691588785046

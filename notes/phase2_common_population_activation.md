@@ -1,0 +1,3 @@
+# SQL30 — Common-population and stratified activation
+
+COMPLETE within recorded-data scope. SQL29 definitions retained; both horizons use the 7d-mature denominator 3921. Earlier-G 1870/no-recorded-earlier-G 2051 partition it. A 24⊆A 7⊆N; incremental=A 7−A 24; gain_pp=100×incremental/N; relative gain=incremental/A 24; conditional late=incremental/(N−A 24). Zero denominators yield NULL. Quantiles use exact PERCENTILE_CONT, NULL-excluding linear interpolation at p×(n−1), among activated IDs separately per horizon/stratum. They are nonadditive, not population survival estimates. Observational contrasts do not establish causal effects or confirmed new users. See F63–F65.

@@ -671,3 +671,27 @@ Full validation:191,866 PASS/0 FAIL/9 NOT VERIFIED/4 NOT APPLICABLE; typed lossl
 - Monthly comparison grain=observed determinant×month×relation×direction×representation×event/family. Previous-observed month may skip calendar months. ID→class changed sets0 among20/192/521 family comparisons; ID→board3/192. These are aggregate counterpart-set diagnostics,not renaming,session identity or ordered transitions.
 
 A's57,272,473 output rows repeat scoped/represented metrics; they must not be added as source event mass. All user-dependent A/D fields remain unavailable rather than0. No user counts,global uniqueness across users,attempt/session identifiers or conversion metrics were computed. Cross-query/source version equivalence remains NOT VERIFIED.
+
+
+## SQL29 — Recorded first-open activation (2026-12-14)
+
+Implemented/executed recorded-ID metric; technical calculation VERIFIED, real acquisition/behavioral interpretation Requires Validation. Does not supersede the blocked Gameplay Funnel Conversion matched-attempt contract. [Full contract/results](phase2_recorded_open_activation.md), F60–F62, CSV29.
+
+Entry=earliest valid first_open across source history; exact nonblank ID, exclude IDs with invalid open timestamps. UTC entry interval [2018-06-13,2018-10-03), W=24h/168h; mature if entry+W<=upper endpoint. Activation=at least one level_start/level_start_quickplay with strictly entry<t<entry+W, first such event determines delay. Each ID contributes once per horizon; intervening/repeated events allowed; ties do not activate and are reported separately. Horizon-specific denominators differ.
+
+Activation rate=A/N; recorded drop-off=(N−A)/N; zero N→NULL. Min/mean/max delay seconds among activated IDs only; not active time or percentiles. 24h N/A=4159/3435, rate82.591969%, drop17.408031%; 168h N/A=3921/3296, rate84.060189%, drop15.939811%. First-open population4319; boundary101; immature59/297. Do not average horizon rates, sum repeated source totals, derive additional late activations from unmatched populations or call nonactivation abandonment. Earlier G/repeated-open/tie diagnostics are overlapping eligible subsets, not exclusion categories. No true installation, attempt, revenue, person or representative-product interpretation follows.
+
+
+## SQL30 — Common-mature and stratified activation (prepared 2026-12-14)
+
+SQL29 accepted COMPLETE. [SQL30 definitions](phase2_common_population_activation.md) preserve SQL29 semantics and restrict both horizons to entry+7d<=UTC upper bound. Expected denominator3921; earlier-G1870, no-recorded-earlier-G2051, pending execution reconciliation. Per stratum A24⊆A7⊆N; incremental=A7−A24, gain_pp=100×incremental/N; drop-off_h=(N−Ah)/N. Zero denominator→NULL. Exact continuous median/P75/P90/P95 seconds among activated IDs only, NULL-excluding linear interpolation. Quantiles are nonadditive. All-row overlaps disjoint strata; do not sum all three rows. Absence of recorded earlier G does not establish a new user; observational differences are not causal. Query/test/Dry Run preparation only; no metric values computed or new finding.
+
+
+## SQL30 executed common-population activation — 2026-12-16
+
+Technically VERIFIED recorded-data calculation; [results/method](phase2_common_population_activation.md), F63–F65. N3921; A24=3229; A7=3296; incrementalI67. Absolute count gainI; absolute rate gain100I/N=1.708748pp; relative gainI/A24=2.074946%; conditional late activationI/(N−A24)=9.682081%. Undefined denominators yield NULL. Relative gain is not a percentage-point change; conditional late activation uses only24h nonactivators. Recorded drop-off17.648559%/15.939811%. No-earlier-G2051 and earlier-G1870 partition the denominator, not confirmed new/existing users. Quantiles exact continuous conditional on activated IDs; no averaging stratum percentiles. F63–F65/report preserve full stratum values and quantiles.31 validation checks PASS; no causal/acquisition/abandonment or attempt claim. Narrow activation ready for closure after review; gameplay path requires separate preparation/authorization.
+
+
+## SQL31 — Prepared Normal recorded same-level paths (2026-12-16)
+
+SQL29–30 accepted COMPLETE within documented scope. [SQL31 definitions/status](phase2_normal_same_level_sequences.md): earliest recorded Normal-start timestamp selected before label/boundary eligibility; freeze one usable normalized numeric level, never re-anchor an invalid/ambiguous first entry. Count eligible recorded IDs with each later same-level marker under strict entry<t<entry+W, W30/120/1440min; mature if entry+W<=UTC2018-10-03, entry>=2018-06-13. Completion-path share=completion-path IDs/eligible IDs, zero denominator NULL; no-completion complement is not failure/abandonment. Overlapping fail/end/retry/reset paths are not exclusive terminal outcomes. First fail/complete comparisons use their earliest later timestamps, not exhaustive subsequence search. Unmatched-outcome emissions use all retained valid same-ID/level history and no strictly prior start; different grain from paths. SQL27 numeric eligibility retained, name not required; neither content equality nor repeated starts validate attempts. All new metrics REQUIRES VALIDATION/cost-BLOCKED; attempt conversion/duration/exclusive outcome/recovery BLOCKED. Eight synthetic cases PASS; Dry Run1,130,801,168>1,073,741,824; no empirical values.

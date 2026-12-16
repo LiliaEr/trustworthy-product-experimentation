@@ -1,3 +1,19 @@
+# Intermediate portfolio checkpoint — 16 December 2026
+
+SQL29–30 recorded-open activation is **COMPLETE within documented scope**. On the common 3,921-ID population, activation is 82.35% within 24h and 84.06% within 7d: 67 additional recorded activations, +1.709pp. Earlier gameplay and unknown capture constrain acquisition meaning; recorded nonprogression is not confirmed abandonment. See [F60–F65](reports/phase2_product_analytics_report.md), [methodology and lessons](notes/research_methodology_and_lessons_learned.md), [checkpoint/privacy/reproducibility](notes/phase2_intermediate_publication.md).
+
+SQL31 Normal same-level sequence analysis is **prepared/tested, COST-BLOCKED and NOT ANALYTICALLY EXECUTED**. Both estimates are 1,130,801,168 bytes, above the unchanged 1 GiB cap; one bounded optimization saved 0%. Full exact SQL28 pipeline remains BLOCKED/NOT VERIFIED; engineering qualification/large stress work is DEFERRED. Flood-It Power BI and final English localization remain future work. The historical README below is retained; this dated status supersedes its earlier current-status paragraph.
+
+Offline aggregate reproduction (no BigQuery/ADC/network):
+
+```sh
+python scripts/validate_public_activation.py
+```
+
+Synthetic/regression tests use the existing dependencies and generated fixtures. Set `FLOODIT_PROJECT_ID=public-test-project`, leave private validation unset, and follow the public test instructions below. No analytical execution is authorized by this publication; all real queries require separate approval, fresh matching Dry Run and the 1GiB cap. Private receipts and exact extreme-observation delays are intentionally unavailable. Existing English content is preserved; this is an intermediate release, not full localization.
+
+---
+
 > Phase 1 analytical content below is retained from the public base, including its historical roadmap; its test command now explicitly selects Phase 1 tests. The following Phase 2 status supersedes the older Flood-It “planned, without results” sentence.
 
 ## Current public status (2026-12-09)

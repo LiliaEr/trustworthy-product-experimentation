@@ -47,3 +47,13 @@ tmp/
 credentials/
 *service-account*.json
 application_default_credentials.json
+
+# Intermediate checkpoint: private operational/validation evidence stays private
+/notes/*execution_receipt.json
+/notes/*dry_run.json
+/notes/phase2_normal_same_level_sequences_validation.json
+/notes/phase2_normal_same_level_sequences_optimization.json
+/notes/phase2_recorded_open_activation_validation.json
+/notes/phase2_common_population_activation_validation.json
+/notes/*permission*.json
+/notes/*.pending-*

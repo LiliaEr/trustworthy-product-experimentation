@@ -558,3 +558,33 @@ Keep strict G06/G07 equality FAILs. Separately, joint-only relations need ID-val
 Temporal ID→class has0 changed sets among20/192/521 Normal/Quickplay/unknown comparisons; ID→board3/192. Changes are observed set differences versus previous observed month,not renaming,ordered sequences or attempts. Gap flags never fill missing months.
 
 F58/F59 in cumulative report record confirmed technical selection and conditional global mapping. Full exact pipeline remains BLOCKED / NOT VERIFIED. Required next review: exact board/user association architecture under cap and common-source/version enforcement; private staging remains separately authorized design,not an executed fallback. No B/C/D,attempt reconstruction,Step2C or funnel conversion. Stop awaiting review.
+
+
+## Accelerated recorded-open activation contract — 2026-12-14
+
+Owner accepts accelerated scope transition COMPLETE. [SQL29 preparation and execution proposal](phase2_recorded_open_activation.md) now defines the narrow first_open→later level_start/level_start_quickplay recorded-ID path. Earliest entry is selected before boundary filtering; 24-hour and 7-day horizon-specific mature populations use strict entry<t<deadline and deadline<=UTC upper bound. Ties are reported separately; invalid-open users excluded conservatively. Five focused generated-data SQL tests PASS. Existing findings/attempt blocks remain unchanged; no analytical results are claimed. Matching SQL29 Dry Run succeeded at 332,489,198 bytes (0.309654696 GiB), within 1 GiB; US/cache disabled, receipt linked from preparation. Separate execution approval is required.
+
+
+## SQL29 executed checkpoint — 2026-12-14
+
+One explicitly authorized execution after fresh mandatory Dry Run completed; [results/validation](phase2_recorded_open_activation.md). Technical recorded activation VERIFIED: 3435/4159 (24h) and3296/3921 (7d); first_open population4319 reconciled. Five synthetic tests and29 aggregate checks PASS. Source/measurement caveats remain; no common-population gain, acquisition, abandonment or attempt conversion is established. This dated checkpoint supersedes SQL29's preparation-only status above, not other candidates' blocks. No additional query authorized; next proposal is a common-mature comparison with earlier-G strata.
+
+
+## SQL30 common-population preparation — 2026-12-14
+
+Owner accepts SQL29 COMPLETE. [SQL30 contract, tests and proposed command](phase2_common_population_activation.md) reuses SQL29 anchor/source/earlier-G logic with a common7d-mature population, expected3921 IDs split1870/2051 (requires empirical reconciliation). Nested24h/7d starts and incremental[24h,168h) activation use fixed denominators. Exact continuous median/P75/P90/P95 are conditional on activation per horizon/stratum; not pooled from stratum quantiles. Five focused tests PASS; mandatory Dry Run332,489,198 bytes within1GiB, US/cache disabled. No analytical execution/results. No causal/new-user/abandonment interpretation; separate execution approval required.
+
+
+## SQL30 executed checkpoint — 2026-12-16
+
+[SQL30 results](phase2_common_population_activation.md) supersede preparation-only status. One approved SELECT after fresh mandatory Dry Run; unchanged SQL, cap1GiB.31 offline checks PASS; existing five preparation tests reused. Common3921/earlier-G1870/no-earlier-G2051 reconcile SQL29.24h/7d activated3229/3296; incremental67, gain1.708748pp, relative2.074946%, conditional late67/692=9.682081%. Zero nesting violations; exact conditional quantiles ordered and inside deadlines. Individual chronology/order statistics not independently re-observed from aggregate outputs. Observed gains/stratum gaps are not causal; no-earlier-G is not confirmed new. Ready to close recorded-open scope pending review and separately prepare Normal same-level recorded sequence. No additional query authorization.
+
+
+## SQL29–30 closure and SQL31 preparation — 2026-12-16
+
+Owner accepts SQL29–30 COMPLETE and closes recorded-open activation within its recorded-data scope; F60–F65/measurement caveats retained. [SQL31 contract](phase2_normal_same_level_sequences.md) prepares Normal first-start→strictly later same-normalized-level marker paths at30min/2h/24h with maturity, invalid/missing level and ambiguous-first-entry exclusions, repeat/tie/co-emission/unmatched-outcome diagnostics. Eight focused synthetic cases PASS. No attempt reconstruction: end!=assumed success; retry/reset are not automatic attempt boundaries. Mandatory Dry Run1,130,801,168 bytes exceeds1GiB by57,059,344: execution BLOCKED, no analytical results/new findings. Reuse SQL27 normalization and SQL28A limitations; no reconstruction. Source-scope or projection redesign requires review and fresh matching Dry Run before any execution approval.
+
+
+## SQL31 one-cycle optimization result — 2026-12-16
+
+Preparation/synthetic validation accepted; one bounded revision completed. [Evidence and trade-offs](phase2_normal_same_level_sequences.md) preserve original SQL/hash/estimate. Explicit typed-slot projection/presence-only STRING and first-start window annotations remove unused intermediate contents/a rejoin; original numeric normalization, admitted-entry onward logic, full period, events, windows/maturity and ambiguity diagnostics unchanged. Thirteen differential/nested-source synthetic cases PASS. One revised Dry Run remains1,130,801,168 bytes,0% reduction,57,059,344 over1GiB. Minimum observed estimate-admission cap1,130,801,168 is informational; cap unchanged. COST-BLOCKED; no empirical result or second cycle. Stop for review of deferred or explicitly changed future scope.
